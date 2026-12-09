@@ -1,0 +1,2102 @@
+{
+  "name": "fake_hanoi",
+  "num_qubits": 27,
+  "calibration_date": "2025-02-26 15:13:14-05:00",
+  "native_gates": [
+    "switch_case",
+    "if_else",
+    "for_loop",
+    "id",
+    "cx",
+    "rz",
+    "reset",
+    "delay",
+    "x",
+    "measure",
+    "sx"
+  ],
+  "coupling_map": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      8
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      12,
+      10
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      12,
+      15
+    ],
+    [
+      13,
+      12
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      14,
+      11
+    ],
+    [
+      14,
+      13
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      15,
+      12
+    ],
+    [
+      15,
+      18
+    ],
+    [
+      16,
+      14
+    ],
+    [
+      16,
+      19
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      18,
+      15
+    ],
+    [
+      18,
+      17
+    ],
+    [
+      18,
+      21
+    ],
+    [
+      19,
+      16
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      19,
+      22
+    ],
+    [
+      20,
+      19
+    ],
+    [
+      21,
+      18
+    ],
+    [
+      21,
+      23
+    ],
+    [
+      22,
+      19
+    ],
+    [
+      22,
+      25
+    ],
+    [
+      23,
+      21
+    ],
+    [
+      23,
+      24
+    ],
+    [
+      24,
+      23
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      25,
+      22
+    ],
+    [
+      25,
+      24
+    ],
+    [
+      25,
+      26
+    ],
+    [
+      26,
+      25
+    ]
+  ],
+  "qubits": {
+    "0": {
+      "T1_us": 198.12618018096398,
+      "T2_us": 312.612210675403,
+      "frequency_GHz": 5.035158462521247,
+      "anharmonicity_GHz": -0.3442608870882861,
+      "readout_error": 0.007600000000000051,
+      "prob_meas0_prep1": 0.0066,
+      "prob_meas1_prep0": 0.0086,
+      "readout_length_ns": 817.7777777777777
+    },
+    "1": {
+      "T1_us": 128.1143557874803,
+      "T2_us": 108.51547022879556,
+      "frequency_GHz": 5.155085514593374,
+      "anharmonicity_GHz": -0.3420755285088729,
+      "readout_error": 0.010199999999999987,
+      "prob_meas0_prep1": 0.0132,
+      "prob_meas1_prep0": 0.0072,
+      "readout_length_ns": 817.7777777777777
+    },
+    "2": {
+      "T1_us": 84.89448891983265,
+      "T2_us": 214.77543858052465,
+      "frequency_GHz": 5.256338908281319,
+      "anharmonicity_GHz": -0.3396746340929643,
+      "readout_error": 0.00770000000000004,
+      "prob_meas0_prep1": 0.009,
+      "prob_meas1_prep0": 0.0064,
+      "readout_length_ns": 817.7777777777777
+    },
+    "3": {
+      "T1_us": 129.0957719484855,
+      "T2_us": 24.12280204799702,
+      "frequency_GHz": 5.0974452366214225,
+      "anharmonicity_GHz": -0.3426974517619815,
+      "readout_error": 0.009399999999999964,
+      "prob_meas0_prep1": 0.0092,
+      "prob_meas1_prep0": 0.0096,
+      "readout_length_ns": 817.7777777777777
+    },
+    "4": {
+      "T1_us": 189.21983739227082,
+      "T2_us": 19.38584227576366,
+      "frequency_GHz": 5.072823197500379,
+      "anharmonicity_GHz": -0.3428593329111622,
+      "readout_error": 0.008299999999999974,
+      "prob_meas0_prep1": 0.0112,
+      "prob_meas1_prep0": 0.0054,
+      "readout_length_ns": 817.7777777777777
+    },
+    "5": {
+      "T1_us": 91.54500172086323,
+      "T2_us": 212.42572781401287,
+      "frequency_GHz": 5.207023129417927,
+      "anharmonicity_GHz": -0.34103575141973025,
+      "readout_error": 0.00660000000000005,
+      "prob_meas0_prep1": 0.0092,
+      "prob_meas1_prep0": 0.004,
+      "readout_length_ns": 817.7777777777777
+    },
+    "6": {
+      "T1_us": 82.88548749837979,
+      "T2_us": 65.50758091670633,
+      "frequency_GHz": 5.020543853903013,
+      "anharmonicity_GHz": -0.344459714463088,
+      "readout_error": 0.020399999999999974,
+      "prob_meas0_prep1": 0.0248,
+      "prob_meas1_prep0": 0.016,
+      "readout_length_ns": 817.7777777777777
+    },
+    "7": {
+      "T1_us": 96.66433622010314,
+      "T2_us": 131.926383084554,
+      "frequency_GHz": 4.9190672586791155,
+      "anharmonicity_GHz": -0.34681187889228726,
+      "readout_error": 0.009700000000000042,
+      "prob_meas0_prep1": 0.0102,
+      "prob_meas1_prep0": 0.0092,
+      "readout_length_ns": 817.7777777777777
+    },
+    "8": {
+      "T1_us": 188.86918880187892,
+      "T2_us": 287.8564956988746,
+      "frequency_GHz": 5.031299394813764,
+      "anharmonicity_GHz": -0.344655741983344,
+      "readout_error": 0.011800000000000033,
+      "prob_meas0_prep1": 0.0144,
+      "prob_meas1_prep0": 0.0092,
+      "readout_length_ns": 817.7777777777777
+    },
+    "9": {
+      "T1_us": 172.80657738213642,
+      "T2_us": 289.6054938822294,
+      "frequency_GHz": 4.874804374729749,
+      "anharmonicity_GHz": -0.34512580457831693,
+      "readout_error": 0.013000000000000012,
+      "prob_meas0_prep1": 0.0238,
+      "prob_meas1_prep0": 0.0022,
+      "readout_length_ns": 817.7777777777777
+    },
+    "10": {
+      "T1_us": 160.88833002691445,
+      "T2_us": 338.86646307803494,
+      "frequency_GHz": 4.821182473117855,
+      "anharmonicity_GHz": -0.34904028505215795,
+      "readout_error": 0.0242,
+      "prob_meas0_prep1": 0.02,
+      "prob_meas1_prep0": 0.0284,
+      "readout_length_ns": 817.7777777777777
+    },
+    "11": {
+      "T1_us": 87.69566085751833,
+      "T2_us": 241.79424197688797,
+      "frequency_GHz": 5.162101512796391,
+      "anharmonicity_GHz": -0.34139674860394525,
+      "readout_error": 0.04200000000000004,
+      "prob_meas0_prep1": 0.05,
+      "prob_meas1_prep0": 0.034,
+      "readout_length_ns": 817.7777777777777
+    },
+    "12": {
+      "T1_us": 199.42638693188078,
+      "T2_us": 175.5708778979219,
+      "frequency_GHz": 4.7185837388855685,
+      "anharmonicity_GHz": -0.3491294979563877,
+      "readout_error": 0.02080000000000004,
+      "prob_meas0_prep1": 0.0216,
+      "prob_meas1_prep0": 0.02,
+      "readout_length_ns": 817.7777777777777
+    },
+    "13": {
+      "T1_us": 43.86484443899163,
+      "T2_us": 93.30037248911026,
+      "frequency_GHz": 4.963160630736814,
+      "anharmonicity_GHz": -0.34380579275621304,
+      "readout_error": 0.050899999999999945,
+      "prob_meas0_prep1": 0.0542,
+      "prob_meas1_prep0": 0.0476,
+      "readout_length_ns": 817.7777777777777
+    },
+    "14": {
+      "T1_us": 223.92681442720104,
+      "T2_us": 23.865612546077383,
+      "frequency_GHz": 5.046610907763818,
+      "anharmonicity_GHz": -0.3441152248069847,
+      "readout_error": 0.00770000000000004,
+      "prob_meas0_prep1": 0.0052,
+      "prob_meas1_prep0": 0.0102,
+      "readout_length_ns": 817.7777777777777
+    },
+    "15": {
+      "T1_us": 86.53207230807124,
+      "T2_us": 21.849115007302288,
+      "frequency_GHz": 4.923656261581108,
+      "anharmonicity_GHz": -0.3183599100684413,
+      "readout_error": 0.039000000000000035,
+      "prob_meas0_prep1": 0.0474,
+      "prob_meas1_prep0": 0.0306,
+      "readout_length_ns": 817.7777777777777
+    },
+    "16": {
+      "T1_us": 115.92193773902206,
+      "T2_us": 210.53466601957055,
+      "frequency_GHz": 4.8833702228460085,
+      "anharmonicity_GHz": -0.3459132501021413,
+      "readout_error": 0.008900000000000019,
+      "prob_meas0_prep1": 0.0112,
+      "prob_meas1_prep0": 0.0066,
+      "readout_length_ns": 817.7777777777777
+    },
+    "17": {
+      "T1_us": 95.50062906910803,
+      "T2_us": 77.23971792280436,
+      "frequency_GHz": 5.222445304739693,
+      "anharmonicity_GHz": -0.33930844300247065,
+      "readout_error": 0.0242,
+      "prob_meas0_prep1": 0.0264,
+      "prob_meas1_prep0": 0.022,
+      "readout_length_ns": 817.7777777777777
+    },
+    "18": {
+      "T1_us": 139.00876431188723,
+      "T2_us": 128.0531845593255,
+      "frequency_GHz": 4.967722763383306,
+      "anharmonicity_GHz": -0.34576142521544906,
+      "readout_error": 0.017000000000000015,
+      "prob_meas0_prep1": 0.018,
+      "prob_meas1_prep0": 0.016,
+      "readout_length_ns": 817.7777777777777
+    },
+    "19": {
+      "T1_us": 174.98035671883912,
+      "T2_us": 192.59293822185344,
+      "frequency_GHz": 5.002463726377635,
+      "anharmonicity_GHz": -0.3450520255249151,
+      "readout_error": 0.006299999999999972,
+      "prob_meas0_prep1": 0.0068,
+      "prob_meas1_prep0": 0.0058,
+      "readout_length_ns": 817.7777777777777
+    },
+    "20": {
+      "T1_us": 137.5359798523607,
+      "T2_us": 78.70886234546931,
+      "frequency_GHz": 5.095620012992076,
+      "anharmonicity_GHz": -0.3410175284732265,
+      "readout_error": 0.005499999999999949,
+      "prob_meas0_prep1": 0.0068,
+      "prob_meas1_prep0": 0.0042,
+      "readout_length_ns": 817.7777777777777
+    },
+    "21": {
+      "T1_us": 167.92783405585996,
+      "T2_us": 32.68351856477438,
+      "frequency_GHz": 4.839270774163124,
+      "anharmonicity_GHz": -0.3475556814081998,
+      "readout_error": 0.08430000000000004,
+      "prob_meas0_prep1": 0.161,
+      "prob_meas1_prep0": 0.0076,
+      "readout_length_ns": 817.7777777777777
+    },
+    "22": {
+      "T1_us": 180.8549607927629,
+      "T2_us": 157.26790443911247,
+      "frequency_GHz": 4.919540658095457,
+      "anharmonicity_GHz": -0.3465227286960821,
+      "readout_error": 0.01319999999999999,
+      "prob_meas0_prep1": 0.0174,
+      "prob_meas1_prep0": 0.009,
+      "readout_length_ns": 817.7777777777777
+    },
+    "23": {
+      "T1_us": 79.23628695883365,
+      "T2_us": 117.35470601558472,
+      "frequency_GHz": 4.920258139015884,
+      "anharmonicity_GHz": -0.3443362354124738,
+      "readout_error": 0.015700000000000047,
+      "prob_meas0_prep1": 0.0182,
+      "prob_meas1_prep0": 0.0132,
+      "readout_length_ns": 817.7777777777777
+    },
+    "24": {
+      "T1_us": 153.29358482770638,
+      "T2_us": 64.43446020179378,
+      "frequency_GHz": 4.991651313902303,
+      "anharmonicity_GHz": -0.3442952100525952,
+      "readout_error": 0.006700000000000039,
+      "prob_meas0_prep1": 0.0068,
+      "prob_meas1_prep0": 0.0066,
+      "readout_length_ns": 817.7777777777777
+    },
+    "25": {
+      "T1_us": 145.79283207294515,
+      "T2_us": 88.61116686183226,
+      "frequency_GHz": 4.812954599471443,
+      "anharmonicity_GHz": -0.34698401102242854,
+      "readout_error": 0.009199999999999986,
+      "prob_meas0_prep1": 0.0096,
+      "prob_meas1_prep0": 0.0088,
+      "readout_length_ns": 817.7777777777777
+    },
+    "26": {
+      "T1_us": 132.1340601297252,
+      "T2_us": 30.95894004582233,
+      "frequency_GHz": 5.019596777720427,
+      "anharmonicity_GHz": -0.34327757947603954,
+      "readout_error": 0.008000000000000007,
+      "prob_meas0_prep1": 0.0098,
+      "prob_meas1_prep0": 0.0062,
+      "readout_length_ns": 817.7777777777777
+    }
+  },
+  "gates": [
+    {
+      "gate": "id",
+      "qubits": [
+        0
+      ],
+      "error": 0.0001252547027603536,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        1
+      ],
+      "error": 0.00014318226565343938,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        2
+      ],
+      "error": 0.0001831793104095417,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        3
+      ],
+      "error": 0.00013949428083349973,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        4
+      ],
+      "error": 0.00014242197960700968,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        5
+      ],
+      "error": 0.0002907812811857765,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        6
+      ],
+      "error": 0.0002828500313222643,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        7
+      ],
+      "error": 0.00014834475159863293,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        8
+      ],
+      "error": 0.00012681638786905504,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        9
+      ],
+      "error": 0.00016434650719709381,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        10
+      ],
+      "error": 0.00012107614900629353,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        11
+      ],
+      "error": 0.00022391427905023127,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        12
+      ],
+      "error": 0.00020590902814645367,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        13
+      ],
+      "error": 0.00026253835651421435,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        14
+      ],
+      "error": 0.00019179243186357968,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        15
+      ],
+      "error": 0.0008241013758599972,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        16
+      ],
+      "error": 0.00013450902735543876,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        17
+      ],
+      "error": 0.0002676123211077238,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        18
+      ],
+      "error": 0.0004814383644015661,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        19
+      ],
+      "error": 0.00014183444783889902,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        20
+      ],
+      "error": 0.00018540601018456415,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        21
+      ],
+      "error": 0.00019379136543637646,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        22
+      ],
+      "error": 0.00037218952809172203,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        23
+      ],
+      "error": 0.00019109353413959175,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        24
+      ],
+      "error": 0.00012527260311121386,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        25
+      ],
+      "error": 0.00018346691755565607,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "id",
+      "qubits": [
+        26
+      ],
+      "error": 0.0001540808404770917,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        0
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        1
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        2
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        3
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        4
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        5
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        6
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        7
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        8
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        9
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        10
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        11
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        12
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        13
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        14
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        15
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        16
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        17
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        18
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        19
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        20
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        21
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        22
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        23
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        24
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        25
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "rz",
+      "qubits": [
+        26
+      ],
+      "error": 0.0,
+      "duration_ns": 0.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        0
+      ],
+      "error": 0.0001252547027603536,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        1
+      ],
+      "error": 0.00014318226565343938,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        2
+      ],
+      "error": 0.0001831793104095417,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        3
+      ],
+      "error": 0.00013949428083349973,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        4
+      ],
+      "error": 0.00014242197960700968,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        5
+      ],
+      "error": 0.0002907812811857765,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        6
+      ],
+      "error": 0.0002828500313222643,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        7
+      ],
+      "error": 0.00014834475159863293,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        8
+      ],
+      "error": 0.00012681638786905504,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        9
+      ],
+      "error": 0.00016434650719709381,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        10
+      ],
+      "error": 0.00012107614900629353,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        11
+      ],
+      "error": 0.00022391427905023127,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        12
+      ],
+      "error": 0.00020590902814645367,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        13
+      ],
+      "error": 0.00026253835651421435,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        14
+      ],
+      "error": 0.00019179243186357968,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        15
+      ],
+      "error": 0.0008241013758599972,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        16
+      ],
+      "error": 0.00013450902735543876,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        17
+      ],
+      "error": 0.0002676123211077238,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        18
+      ],
+      "error": 0.0004814383644015661,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        19
+      ],
+      "error": 0.00014183444783889902,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        20
+      ],
+      "error": 0.00018540601018456415,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        21
+      ],
+      "error": 0.00019379136543637646,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        22
+      ],
+      "error": 0.00037218952809172203,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        23
+      ],
+      "error": 0.00019109353413959175,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        24
+      ],
+      "error": 0.00012527260311121386,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        25
+      ],
+      "error": 0.00018346691755565607,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "sx",
+      "qubits": [
+        26
+      ],
+      "error": 0.0001540808404770917,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        0
+      ],
+      "error": 0.0001252547027603536,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        1
+      ],
+      "error": 0.00014318226565343938,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        2
+      ],
+      "error": 0.0001831793104095417,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        3
+      ],
+      "error": 0.00013949428083349973,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        4
+      ],
+      "error": 0.00014242197960700968,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        5
+      ],
+      "error": 0.0002907812811857765,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        6
+      ],
+      "error": 0.0002828500313222643,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        7
+      ],
+      "error": 0.00014834475159863293,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        8
+      ],
+      "error": 0.00012681638786905504,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        9
+      ],
+      "error": 0.00016434650719709381,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        10
+      ],
+      "error": 0.00012107614900629353,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        11
+      ],
+      "error": 0.00022391427905023127,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        12
+      ],
+      "error": 0.00020590902814645367,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        13
+      ],
+      "error": 0.00026253835651421435,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        14
+      ],
+      "error": 0.00019179243186357968,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        15
+      ],
+      "error": 0.0008241013758599972,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        16
+      ],
+      "error": 0.00013450902735543876,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        17
+      ],
+      "error": 0.0002676123211077238,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        18
+      ],
+      "error": 0.0004814383644015661,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        19
+      ],
+      "error": 0.00014183444783889902,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        20
+      ],
+      "error": 0.00018540601018456415,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        21
+      ],
+      "error": 0.00019379136543637646,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        22
+      ],
+      "error": 0.00037218952809172203,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        23
+      ],
+      "error": 0.00019109353413959175,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        24
+      ],
+      "error": 0.00012527260311121386,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        25
+      ],
+      "error": 0.00018346691755565607,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "x",
+      "qubits": [
+        26
+      ],
+      "error": 0.0001540808404770917,
+      "duration_ns": 32.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        14,
+        16
+      ],
+      "error": 0.017212045230798334,
+      "duration_ns": 440.88888888888886
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        16,
+        14
+      ],
+      "error": 0.017212045230798334,
+      "duration_ns": 472.88888888888886
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        14,
+        13
+      ],
+      "error": 0.007106447241030406,
+      "duration_ns": 334.22222222222223
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        13,
+        14
+      ],
+      "error": 0.007106447241030406,
+      "duration_ns": 366.22222222222223
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        9,
+        8
+      ],
+      "error": 0.0053245082456939985,
+      "duration_ns": 540.4444444444445
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        8,
+        9
+      ],
+      "error": 0.0053245082456939985,
+      "duration_ns": 572.4444444444445
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        17,
+        18
+      ],
+      "error": 0.008001767631986262,
+      "duration_ns": 462.2222222222222
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        18,
+        17
+      ],
+      "error": 0.008001767631986262,
+      "duration_ns": 494.2222222222222
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        11,
+        8
+      ],
+      "error": 0.005628500584484691,
+      "duration_ns": 280.88888888888886
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        8,
+        11
+      ],
+      "error": 0.005628500584484691,
+      "duration_ns": 344.88888888888886
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        10,
+        12
+      ],
+      "error": 0.003785266032026696,
+      "duration_ns": 298.66666666666663
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        12,
+        10
+      ],
+      "error": 0.003785266032026696,
+      "duration_ns": 330.66666666666663
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        24,
+        23
+      ],
+      "error": 0.006033483074500107,
+      "duration_ns": 320.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        23,
+        24
+      ],
+      "error": 0.006033483074500107,
+      "duration_ns": 352.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        25,
+        22
+      ],
+      "error": 0.006302351001943762,
+      "duration_ns": 312.88888888888886
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        22,
+        25
+      ],
+      "error": 0.006302351001943762,
+      "duration_ns": 344.88888888888886
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        7,
+        10
+      ],
+      "error": 0.0043391697504023,
+      "duration_ns": 202.66666666666666
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        10,
+        7
+      ],
+      "error": 0.0043391697504023,
+      "duration_ns": 266.66666666666663
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        20,
+        19
+      ],
+      "error": 0.004448040292188232,
+      "duration_ns": 348.4444444444444
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        5,
+        3
+      ],
+      "error": 0.0051126986433957244,
+      "duration_ns": 188.44444444444443
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        3,
+        5
+      ],
+      "error": 0.0051126986433957244,
+      "duration_ns": 252.4444444444444
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        8,
+        5
+      ],
+      "error": 0.009020371498925428,
+      "duration_ns": 561.7777777777777
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        0,
+        1
+      ],
+      "error": 0.0068192304769660594,
+      "duration_ns": 327.1111111111111
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        1,
+        0
+      ],
+      "error": 0.0068192304769660594,
+      "duration_ns": 359.1111111111111
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        2,
+        1
+      ],
+      "error": 0.004239230741868688,
+      "duration_ns": 206.2222222222222
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        1,
+        2
+      ],
+      "error": 0.004239230741868688,
+      "duration_ns": 270.22222222222223
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        19,
+        20
+      ],
+      "error": 1.0,
+      "duration_ns": 380.4444444444444
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        6,
+        7
+      ],
+      "error": 0.0054767459017449616,
+      "duration_ns": 284.44444444444446
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        7,
+        6
+      ],
+      "error": 0.0054767459017449616,
+      "duration_ns": 316.4444444444444
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        24,
+        25
+      ],
+      "error": 0.015453526923782823,
+      "duration_ns": 576.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        25,
+        24
+      ],
+      "error": 0.015453526923782823,
+      "duration_ns": 608.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        26,
+        25
+      ],
+      "error": 0.0050960395776969425,
+      "duration_ns": 195.55555555555554
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        25,
+        26
+      ],
+      "error": 0.0050960395776969425,
+      "duration_ns": 259.55555555555554
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        18,
+        15
+      ],
+      "error": 0.022448779275279745,
+      "duration_ns": 604.4444444444445
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        15,
+        18
+      ],
+      "error": 0.022448779275279745,
+      "duration_ns": 636.4444444444445
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        18,
+        21
+      ],
+      "error": 0.004447835987661991,
+      "duration_ns": 241.77777777777774
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        21,
+        18
+      ],
+      "error": 0.004447835987661991,
+      "duration_ns": 305.77777777777777
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        4,
+        7
+      ],
+      "error": 0.012182420520935822,
+      "duration_ns": 263.1111111111111
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        7,
+        4
+      ],
+      "error": 0.012182420520935822,
+      "duration_ns": 327.1111111111111
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        21,
+        23
+      ],
+      "error": 0.007696424685212949,
+      "duration_ns": 576.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        23,
+        21
+      ],
+      "error": 0.007696424685212949,
+      "duration_ns": 608.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        14,
+        11
+      ],
+      "error": 0.012848793432155975,
+      "duration_ns": 696.8888888888888
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        11,
+        14
+      ],
+      "error": 0.012848793432155975,
+      "duration_ns": 728.8888888888888
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        5,
+        8
+      ],
+      "error": 1.0,
+      "duration_ns": 593.7777777777777
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        19,
+        16
+      ],
+      "error": 0.006332908669511417,
+      "duration_ns": 327.1111111111111
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        16,
+        19
+      ],
+      "error": 0.006332908669511417,
+      "duration_ns": 359.1111111111111
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        1,
+        4
+      ],
+      "error": 0.00409993874362341,
+      "duration_ns": 181.33333333333331
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        4,
+        1
+      ],
+      "error": 0.00409993874362341,
+      "duration_ns": 245.33333333333331
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        2,
+        3
+      ],
+      "error": 0.010145181002296139,
+      "duration_ns": 352.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        3,
+        2
+      ],
+      "error": 0.010145181002296139,
+      "duration_ns": 416.0
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        19,
+        22
+      ],
+      "error": 0.011642981017034842,
+      "duration_ns": 248.8888888888889
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        22,
+        19
+      ],
+      "error": 0.011642981017034842,
+      "duration_ns": 280.88888888888886
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        13,
+        12
+      ],
+      "error": 0.004405457297923271,
+      "duration_ns": 405.3333333333333
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        12,
+        13
+      ],
+      "error": 0.004405457297923271,
+      "duration_ns": 437.3333333333333
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        15,
+        12
+      ],
+      "error": 0.011097742981315939,
+      "duration_ns": 376.88888888888886
+    },
+    {
+      "gate": "cx",
+      "qubits": [
+        12,
+        15
+      ],
+      "error": 0.011097742981315939,
+      "duration_ns": 408.88888888888886
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        0
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        1
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        2
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        3
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        4
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        5
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        6
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        7
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        8
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        9
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        10
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        11
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        12
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        13
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        14
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        15
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        16
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        17
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        18
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        19
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        20
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        21
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        22
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        23
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        24
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        25
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    },
+    {
+      "gate": "reset",
+      "qubits": [
+        26
+      ],
+      "error": NaN,
+      "duration_ns": 849.7777777777777
+    }
+  ]
+}

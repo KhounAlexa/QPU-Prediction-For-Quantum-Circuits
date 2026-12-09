@@ -1,0 +1,15 @@
+# rebuildable / large outputs
+transpiled/
+esp_all_levels.csv
+esp_all_levels_wide.csv
+circuits/
+
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# run logs and pids
+*.log
+*.pid
+.DS_Store
