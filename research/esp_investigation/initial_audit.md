@@ -183,7 +183,7 @@ but positive, and the share of exact zeros never exceeds 29%, so the median cann
 
 (All 24 qubit counts are in `audit_tables.md`.) The median ESP falls by roughly one order of
 magnitude per added qubit up to 16 qubits and faster beyond, reaching 1e-65 at 25 qubits. The
-exact-zero share is flat at 7-10% from 9 to 16 qubits (Hanoi's faulty edge, section 5), then
+exact-zero share is flat at 7-10% from 9 to 16 qubits (Hanoi's faulty edges, section 5), then
 rises to 29% as the Eagle devices start to underflow.
 
 By family: the structured families have 6.5-9.4% exact zeros and medians between 0.18 and
@@ -273,7 +273,7 @@ path already computes) would make every one of these rows finite and rankable.
 
 | Backend | faulty 2q gate instances (error = 1.0) | faulty 1q gate instances |
 |---|---|---|
-| Hanoi | 2 (`cx`, one edge in both directions) | 0 |
+| Hanoi | 2 (`cx` on edges (5,8) and (19,20)) | 0 |
 | Brisbane | 1 (`ecr`) | 0 |
 | Sherbrooke | 9 (`ecr`) | 0 |
 | Strasbourg | 2 (`ecr`) | 3 (`id`, `sx`, `x` on one qubit) |
@@ -281,7 +281,7 @@ path already computes) would make every one of these rows finite and rankable.
 | Fez | 14 (`cz`) | 0 |
 | Boston | 2 (`cz`) | 3 (one qubit) |
 
-- One faulty edge on the 27-qubit Hanoi zeroes 24% of all Hanoi rows: qiskit's layout and
+- Two faulty edges on the 27-qubit Hanoi zero 24% of all Hanoi rows: qiskit's layout and
   routing passes use the coupling map only and do not treat error = 1.0 as forbidden. 50,547
   of the 60,682 calibration zeros occur at level 0 (trivial layout, no error-aware placement).
 - Faulty-gate uses per zero row: median 105, maximum 6,721. The transpiler routes through the
