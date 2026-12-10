@@ -78,3 +78,33 @@ def pair_resolvable(a: dict, b: dict) -> bool:
             return False
         return abs(math.log10(a["value"]) - math.log10(b["value"])) >= PAIR_MIN_DECADES
     return a["hi"] < b["lo"] or b["hi"] < a["lo"]
+
+
+# ----------------------------------------------------------------------------- version 3 (large-circuit run)
+def truth_entry_v3(r, quantity: str) -> dict:
+    """truth_entry plus `point` (a usable point estimate exists: exact row or c > 0 for SP;
+    resolved for POL/ABC) and `noise_dominated` (the value cannot be told from the fully depolarised
+    reference: SP not resolved, POL/ABC interval reaching the reference)."""
+    e = truth_entry(r, quantity)
+    c = int(r["c"])
+    e["c"] = c
+    if quantity == "SP":
+        e["point"] = e["exact"] or c > 0
+        e["noise_dominated"] = e["status"] != "resolved"
+    else:                                   # POL / ABC: a value whose interval reaches the
+        e["point"] = e["status"] == "resolved"   # reference has no usable point (or log) value
+        e["noise_dominated"] = e["status"] != "resolved"
+    return e
+
+
+def pair_resolvable_v3(a: dict, b: dict) -> bool:
+    """Intervals disjoint, whatever the status or the side of the reference. A device whose
+    interval is [0, 3/S] (no success observed) is resolvable against one whose lower end is
+    above 3/S; two devices resolved on opposite sides of the reference are resolvable."""
+    if a["exact"] and b["exact"]:
+        if a["quantity"] == "ABC":
+            return abs(a["value"] - b["value"]) >= PAIR_MIN_ABC
+        if a["value"] <= 0 or b["value"] <= 0:
+            return False
+        return abs(math.log10(a["value"]) - math.log10(b["value"])) >= PAIR_MIN_DECADES
+    return a["hi"] < b["lo"] or b["hi"] < a["lo"]

@@ -95,3 +95,29 @@ def readout_matrices(nm: NoiseModel, qubits) -> dict[int, np.ndarray]:
         err = nm._local_readout_errors.get((q,))
         out[q] = np.eye(2) if err is None else np.array(err.probabilities)
     return out
+
+
+# ----------------------------------------------------------------------------- ablation variants (large-circuit run)
+_VARIANT: dict[tuple[str, bool, bool], NoiseModel] = {}
+
+
+def pauli_noise_variant(backend_cls: str, readout: bool, idle: bool) -> NoiseModel:
+    """The Pauli-approximated model with the readout errors and/or the idle (delay) relaxation
+    removed. (readout=True, idle=True) is pauli_noise_model itself. Used to decompose the
+    simulated success probability into gate, measurement and idle contributions."""
+    key = (backend_cls, readout, idle)
+    if key not in _VARIANT:
+        import copy
+        base = pauli_noise_model(backend_cls)
+        if readout and idle:
+            nm = base
+        else:
+            nm = copy.copy(base)                               # shallow: the error dicts are shared, not mutated
+            if not idle:
+                nm._custom_noise_passes = []
+            if not readout:
+                nm._local_readout_errors = {}
+                nm._default_readout_error = None
+                nm._noise_instructions = set(base._noise_instructions) - {"measure"}
+        _VARIANT[key] = nm
+    return _VARIANT[key]

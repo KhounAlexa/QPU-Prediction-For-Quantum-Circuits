@@ -263,3 +263,143 @@ def bootstrap_v2(rows: list[dict], keys=("concordance", "accuracy"), n_resample:
         out[f"{k}_lo"] = float(np.percentile(a, 2.5)) if len(a) else float("nan")
         out[f"{k}_hi"] = float(np.percentile(a, 97.5)) if len(a) else float("nan")
     return out
+
+
+# ----------------------------------------------------------------------------- version 3 (large-circuit run)
+def pair_stats_v3(est: dict, truth: dict, resolvable) -> dict:
+    """Three tiers of pairs over the devices present in both dicts.
+
+    point tier     both devices have a point estimate (`point`): C, D, T from the point values
+    resolved tier  both devices have status 'resolved' (any side of the reference): C_r, D_r, T_r
+    resolvable     `resolvable(a, b)` (disjoint intervals, any status, any side): C_res, D_res, T_res
+    U, U_r, U_res are the remaining pairs of each tier. Ties (equal estimate or equal truth)
+    are counted separately in every tier.
+    """
+    devs = [d for d in est if d in truth]
+    k = {"C": 0, "D": 0, "T": 0, "C_r": 0, "D_r": 0, "T_r": 0, "C_res": 0, "D_res": 0, "T_res": 0}
+    for a, b in combinations(devs, 2):
+        ta, tb = truth[a], truth[b]
+        st, se = _sign(ta["value"] - tb["value"]), _sign(est[a] - est[b])
+        kind = "T" if (st == 0 or se == 0) else ("C" if st == se else "D")
+        if ta["point"] and tb["point"]:
+            k[kind] += 1
+        if ta["status"] == "resolved" and tb["status"] == "resolved":
+            k[kind + "_r"] += 1
+        if resolvable(ta, tb):
+            k[kind + "_res"] += 1
+    n_pairs = len(devs) * (len(devs) - 1) // 2
+    return {"n_pairs": n_pairs, **k, "U": n_pairs - k["C"] - k["D"] - k["T"],
+            "U_r": n_pairs - k["C_r"] - k["D_r"] - k["T_r"], "U_res": n_pairs - k["C_res"] - k["D_res"] - k["T_res"]}
+
+
+def spearman_v3(est: dict, truth: dict) -> float:
+    """Spearman rho (average ranks) over the devices with a point estimate (>= 3)."""
+    from scipy.stats import spearmanr
+    devs = [d for d in est if d in truth and truth[d]["point"]]
+    if len(devs) < 3:
+        return float("nan")
+    x = [est[d] for d in devs]
+    y = [truth[d]["value"] for d in devs]
+    if len(set(x)) < 2 or len(set(y)) < 2:
+        return float("nan")
+    return float(spearmanr(x, y).statistic)
+
+
+def selection_v3(est: dict, truth: dict) -> dict:
+    """Best-device selection with every device, resolved or not, as a possible best.
+
+    chosen = argmax estimate.  L = max over devices of the lower interval end.
+    candidates = devices whose upper end >= L: every device that could be the true best,
+    including those without a point estimate (interval [0, 3/S]).
+    tolerant_correct = chosen in candidates (always decidable).
+    strict: decidable and correct when candidates == {chosen}; decidable and wrong when chosen
+            is not a candidate; otherwise *undecidable* (chosen is one of several possible
+            bests) and excluded from the strict accuracy.
+    point_correct = chosen == argmax of the point values (the uncorrected statistic, for
+            comparison only; NaN when the chosen device or no device has a point value).
+    Regret: abs_regret and log_regret from point values (NaN without them); abs_regret_lb /
+            log_regret_lb = max(0, L - hi(chosen)) and log10 L - log10 hi(chosen), the
+            interval lower bounds, which are the only numbers available when the chosen device
+            has no point value (censored = True then); abs_regret_ub = max hi - lo(chosen).
+    all_noise_dominated = every device is noise-dominated (objective 9).
+    """
+    chosen = max(est, key=est.get)
+    tc = truth[chosen]
+    L = max(t["lo"] for t in truth.values())
+    cands = [d for d, t in truth.items() if t["hi"] >= L]
+    pts = [d for d, t in truth.items() if t["point"]]
+    point_best = max(pts, key=lambda d: truth[d]["value"]) if pts else None
+    out = {"chosen": chosen, "chosen_status": tc["status"], "chosen_point": bool(tc["point"]),
+           "n_candidates": len(cands), "candidates": "|".join(sorted(cands)), "point_best": point_best,
+           "n_resolved": sum(t["status"] == "resolved" for t in truth.values()),
+           "all_noise_dominated": all(t["noise_dominated"] for t in truth.values()),
+           "tolerant_correct": float(chosen in cands),
+           "strict_decidable": chosen not in cands or len(cands) == 1,
+           "strict_correct": float("nan"), "point_correct": float("nan"), "censored": not tc["point"],
+           "abs_regret": float("nan"), "log_regret": float("nan"), "rel_regret": float("nan"),
+           "abs_regret_lb": max(0.0, L - tc["hi"]),
+           "log_regret_lb": (math.log10(L) - math.log10(tc["hi"])) if L > tc["hi"] > 0 else 0.0,
+           "abs_regret_ub": max(t["hi"] for t in truth.values()) - tc["lo"]}
+    if out["strict_decidable"]:
+        out["strict_correct"] = float(chosen in cands)
+    if point_best is not None and tc["point"]:
+        tb = truth[point_best]
+        out["point_correct"] = float(chosen == point_best)
+        out["abs_regret"] = tb["value"] - tc["value"]
+        out["rel_regret"] = 1.0 - tc["value"] / tb["value"] if tb["value"] > 0 else float("nan")
+        out["log_regret"] = (math.log10(tb["value"]) - math.log10(tc["value"])) if tb["value"] > 0 and tc["value"] > 0 else float("nan")
+    return out
+
+
+def summarise_v3(rows: list[dict]) -> dict:
+    P = sum(r["n_pairs"] for r in rows)
+    keys = ("C", "D", "T", "U", "C_r", "D_r", "T_r", "U_r", "C_res", "D_res", "T_res", "U_res")
+    agg = {k: sum(r[k] for r in rows) for k in keys}
+    conc = lambda c, d: agg[c] / (agg[c] + agg[d]) if agg[c] + agg[d] else float("nan")  # noqa: E731
+    ev = [r for r in rows if not r["all_noise_dominated"]]      # selection is meaningless there
+    dec = [r for r in ev if r["strict_decidable"]]
+    pt = [r for r in ev if not math.isnan(r["point_correct"])]
+    absr = np.array([r["abs_regret"] for r in pt if not math.isnan(r["abs_regret"])])
+    logs = np.array([r["log_regret"] for r in pt if not math.isnan(r["log_regret"])])
+    lbs = np.array([r["abs_regret_lb"] for r in ev])
+    llbs = np.array([r["log_regret_lb"] for r in ev])
+    cens = [r for r in ev if r["censored"]]
+    sp = np.array([r["spearman"] for r in rows if not math.isnan(r.get("spearman", float("nan")))])
+    q = lambda a, p: float(np.percentile(a, p)) if len(a) else float("nan")  # noqa: E731
+    return {"n_instances": len(rows), "n_pairs": P, **agg,
+            "concordance": conc("C", "D"), "kendall_tau_a": (agg["C"] - agg["D"]) / P if P else float("nan"),
+            "unresolved_frac": agg["U"] / P if P else float("nan"), "tie_frac": agg["T"] / P if P else float("nan"),
+            "concordance_r": conc("C_r", "D_r"), "unresolved_r_frac": agg["U_r"] / P if P else float("nan"),
+            "concordance_res": conc("C_res", "D_res"), "unresolvable_frac": agg["U_res"] / P if P else float("nan"),
+            "spearman_mean": float(sp.mean()) if len(sp) else float("nan"), "n_spearman": len(sp),
+            "n_evaluable": len(ev), "n_strict_decidable": len(dec), "undecidable_frac": 1 - len(dec) / len(ev) if ev else float("nan"),
+            "strict_accuracy": float(np.mean([r["strict_correct"] for r in dec])) if dec else float("nan"),
+            "tolerant_accuracy": float(np.mean([r["tolerant_correct"] for r in ev])) if ev else float("nan"),
+            "n_point": len(pt), "point_accuracy": float(np.mean([r["point_correct"] for r in pt])) if pt else float("nan"),
+            "n_censored": len(cens), "n_all_noise_dominated": int(sum(r["all_noise_dominated"] for r in rows)),
+            "candidates_mean": float(np.mean([r["n_candidates"] for r in ev])) if ev else float("nan"),
+            "abs_regret_mean": float(absr.mean()) if len(absr) else float("nan"), "abs_regret_p90": q(absr, 90),
+            "abs_regret_max": float(absr.max()) if len(absr) else float("nan"),
+            "abs_regret_lb_max": float(lbs.max()) if len(lbs) else float("nan"),
+            "n_regret_lb_positive": int((lbs > 0).sum()),
+            "log_regret_n": len(logs), "log_regret_median": q(logs, 50), "log_regret_p90": q(logs, 90),
+            "log_regret_max": float(logs.max()) if len(logs) else float("nan"),
+            "log_regret_lb_max": float(llbs.max()) if len(llbs) else float("nan")}
+
+
+def bootstrap_v3(rows: list[dict], keys=("concordance_res", "strict_accuracy", "tolerant_accuracy"), n_resample: int = 1000, seed: int = 0) -> dict:
+    rng = np.random.default_rng(seed)
+    out = {}
+    if not rows:
+        return {f"{k}_{b}": float("nan") for k in keys for b in ("lo", "hi")}
+    vals = {k: [] for k in keys}
+    for _ in range(n_resample):
+        pick = [rows[i] for i in rng.integers(0, len(rows), len(rows))]
+        s = summarise_v3(pick)
+        for k in keys:
+            vals[k].append(s[k])
+    for k in keys:
+        a = np.array([v for v in vals[k] if not math.isnan(v)])
+        out[f"{k}_lo"] = float(np.percentile(a, 2.5)) if len(a) else float("nan")
+        out[f"{k}_hi"] = float(np.percentile(a, 97.5)) if len(a) else float("nan")
+    return out
