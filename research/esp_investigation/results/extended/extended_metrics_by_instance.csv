@@ -1,0 +1,241 @@
+truth,track,n,d,instance,n_pairs,C,D,T,U,C_res,D_res,T_res,U_res,chosen,chosen_status,n_resolved,evaluable,decidable,best,best_uncertain,correct,tolerant_correct,abs_regret,log_regret,rel_regret,censored_log_regret_lb,censored,spearman
+A: exact SP (+sv fallback),A,8,1,0,6,6,0,0,0,1,0,0,5,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,8,1,1,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,8,1,2,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,8,1,3,6,5,1,0,0,2,0,0,4,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,8,1,4,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,8,3,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,8,3,1,6,1,5,0,0,0,3,0,3,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.05566995254434892,0.03942455074156584,0.08677992628181297,,False,-0.7999999999999999
+A: exact SP (+sv fallback),A,8,3,2,6,4,2,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.015792260106725853,0.007603626353183082,0.01735562227228915,,False,0.6000000000000001
+A: exact SP (+sv fallback),A,8,3,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,8,3,4,6,5,1,0,0,4,0,0,2,sherbrooke,resolved,4,True,True,hanoi,False,0.0,1.0,0.023288109052402417,0.013058057521955116,0.029619764169604434,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,8,10,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,8,10,1,6,4,2,0,0,4,2,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.39999999999999997
+A: exact SP (+sv fallback),A,8,10,2,6,3,3,0,0,2,1,0,3,brisbane,resolved,4,True,True,hanoi,False,0.0,1.0,0.004767996503870053,0.0067251593251268504,0.015365971588740646,,False,0.0
+A: exact SP (+sv fallback),A,8,10,3,6,6,0,0,0,6,0,0,0,brisbane,resolved,4,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,8,10,4,6,6,0,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,12,1,0,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,12,1,1,6,5,1,0,0,5,0,0,1,brisbane,resolved,4,True,True,hanoi,False,0.0,1.0,0.020302279655906696,0.010322003425649914,0.023487073546795356,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,12,1,2,6,6,0,0,0,2,0,0,4,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,12,1,3,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.03508610035707671,0.020887062656144068,0.046956031168579826,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,12,1,4,6,5,1,0,0,5,0,0,1,brisbane,resolved,4,True,True,hanoi,False,0.0,1.0,0.026973293207926963,0.014084150048153651,0.03190974164336202,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,12,3,0,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,12,3,1,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,12,3,2,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,12,3,3,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,12,3,4,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,12,10,0,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,12,10,1,6,5,1,0,0,5,1,0,0,strasbourg,resolved,4,True,True,hanoi,False,0.0,0.0,0.025466557071626997,0.29264066688938484,0.4902475367065725,,False,0.7999999999999999
+A: exact SP (+sv fallback),A,12,10,2,6,6,0,0,0,6,0,0,0,brisbane,resolved,4,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,12,10,3,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact SP (+sv fallback),A,12,10,4,6,5,1,0,0,5,1,0,0,brisbane,resolved,4,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,8,1,0,6,6,0,0,0,2,0,0,4,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,8,1,1,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,8,1,2,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,8,1,3,6,5,1,0,0,3,0,0,3,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,8,1,4,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,8,3,0,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,8,3,1,6,0,6,0,0,0,5,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.09855018247432401,0.08177355427549185,0.17162602594357568,,False,-1.0
+A: exact POL (+sv fallback),A,8,3,2,6,4,2,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.027274353592717793,0.01371308602829787,0.031082245594098556,,False,0.6000000000000001
+A: exact POL (+sv fallback),A,8,3,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,8,3,4,6,5,1,0,0,4,0,0,2,sherbrooke,resolved,4,True,True,hanoi,False,0.0,1.0,0.024985574482401574,0.015514444466189936,0.03509278116833603,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,8,10,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,8,10,1,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,8,10,2,6,3,3,0,0,3,1,0,2,brisbane,resolved,4,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,0.19999999999999998
+A: exact POL (+sv fallback),A,8,10,3,6,6,0,0,0,6,0,0,0,brisbane,resolved,4,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,8,10,4,6,6,0,0,0,6,0,0,0,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,12,1,0,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,12,1,1,6,5,1,0,0,5,0,0,1,brisbane,resolved,4,True,True,hanoi,False,0.0,1.0,0.027166576222255934,0.014898339631443436,0.03372295975816775,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,12,1,2,6,6,0,0,0,4,0,0,2,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,12,1,3,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.04742596809161692,0.03308068797569322,0.07334235720021176,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,12,1,4,6,5,1,0,0,5,1,0,0,brisbane,resolved,4,True,True,hanoi,False,0.0,0.0,0.04020520476847422,0.02289556154202453,0.05135343508426882,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,12,3,0,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,12,3,1,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact POL (+sv fallback),A,12,3,2,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,12,3,3,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,12,3,4,6,4,2,0,0,3,0,0,3,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.0016820307890291764,0.0012223429418572462,0.002810591507814375,,False,0.39999999999999997
+A: exact POL (+sv fallback),A,12,10,0,6,0,0,0,6,0,0,0,6,hanoi,resolved,1,False,False,,False,,,,,,,False,
+A: exact POL (+sv fallback),A,12,10,1,6,2,1,0,3,2,1,0,3,strasbourg,resolved,3,True,True,hanoi,False,0.0,0.0,0.020796655640926285,0.3564366821430638,0.5598878908048515,,False,0.5
+A: exact POL (+sv fallback),A,12,10,2,6,3,0,0,3,3,0,0,3,brisbane,resolved,3,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,12,10,3,6,3,0,0,3,2,0,0,4,hanoi,resolved,3,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact POL (+sv fallback),A,12,10,4,6,0,0,0,6,0,0,0,6,brisbane,at_reference,0,False,False,,False,,,,,,,False,
+A: exact ABC (+sv fallback),A,8,1,0,6,6,0,0,0,1,0,0,5,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,8,1,1,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,8,1,2,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,8,1,3,6,5,1,0,0,2,0,0,4,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,8,1,4,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,8,3,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,8,3,1,6,4,2,0,0,2,1,0,3,sherbrooke,resolved,4,True,True,strasbourg,False,0.0,1.0,0.0028523078815616554,0.0013403721227215337,0.0030815630765405055,,False,0.6000000000000001
+A: exact ABC (+sv fallback),A,8,3,2,6,4,2,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.0009780670445600492,0.00043103320126003895,0.0009919982678874284,,False,0.6000000000000001
+A: exact ABC (+sv fallback),A,8,3,3,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,8,3,4,6,5,1,0,0,4,1,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.005221913839088432,0.002353843824819119,0.005405264404629295,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,8,10,0,6,6,0,0,0,3,0,0,3,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,8,10,1,6,3,3,0,0,3,3,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.19999999999999998
+A: exact ABC (+sv fallback),A,8,10,2,6,3,3,0,0,3,3,0,0,brisbane,resolved,4,True,True,hanoi,False,0.0,0.0,0.03368084868674204,0.018391738067582916,0.04146436749531446,,False,0.0
+A: exact ABC (+sv fallback),A,8,10,3,6,5,1,0,0,4,1,0,1,brisbane,resolved,4,True,True,strasbourg,False,0.0,0.0,0.017204535896893414,0.010902546149640036,0.02479155417045853,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,8,10,4,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,1,0,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,12,1,1,6,5,1,0,0,4,0,0,2,brisbane,resolved,4,True,True,hanoi,False,0.0,1.0,0.0021181951780843145,0.0009324638930558573,0.002144774137861405,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,1,2,6,6,0,0,0,1,0,0,5,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,12,1,3,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,1.0,0.0035917478185860663,0.001601815958357478,0.003681524059015895,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,1,4,6,5,1,0,0,5,0,0,1,brisbane,resolved,4,True,True,hanoi,False,0.0,1.0,0.002266025213715106,0.00100003595887859,0.002300018785390101,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,3,0,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,3,1,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,12,3,2,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,12,3,3,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,3,4,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,10,0,6,4,2,0,0,3,1,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.39999999999999997
+A: exact ABC (+sv fallback),A,12,10,1,6,5,1,0,0,5,1,0,0,strasbourg,resolved,4,True,True,hanoi,False,0.0,0.0,0.037020309358533066,0.02602985446139805,0.05817514903872867,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,10,2,6,5,1,0,0,5,1,0,0,brisbane,resolved,4,True,True,strasbourg,False,0.0,0.0,0.006097789291162892,0.004179690753726317,0.009577930246073785,,False,0.7999999999999999
+A: exact ABC (+sv fallback),A,12,10,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+A: exact ABC (+sv fallback),A,12,10,4,6,5,1,0,0,3,0,0,3,brisbane,resolved,4,True,True,hanoi,False,0.0,1.0,0.0030797196984582165,0.0022739107254391155,0.0052221896482183006,,False,0.7999999999999999
+B: stabilizer SP,B,8,1,0,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.005299999999999971,0.0025237292159537086,0.005794249480704061,,False,0.7999999999999999
+B: stabilizer SP,B,8,1,1,6,6,0,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,8,1,2,6,4,2,0,0,4,1,0,1,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.019100000000000006,0.009066425335958389,0.020659816116819885,,False,0.39999999999999997
+B: stabilizer SP,B,8,1,3,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.0033999999999999586,0.001646707937489375,0.0037845057880676602,,False,0.7999999999999999
+B: stabilizer SP,B,8,1,4,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,8,3,0,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,8,3,1,6,4,2,0,0,4,2,0,0,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.0353,0.02549671336090939,0.0570182523017283,,False,0.39999999999999997
+B: stabilizer SP,B,8,3,2,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,8,3,3,6,1,5,0,0,1,5,0,0,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.14580000000000004,0.10370123347794247,0.2124125874125875,,False,-0.7999999999999999
+B: stabilizer SP,B,8,3,4,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,8,10,0,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,1.0,0.008299999999999988,0.036860580874139126,0.08137254901960778,,False,0.7999999999999999
+B: stabilizer SP,B,8,10,1,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,8,10,2,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,8,10,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,8,10,4,6,5,1,0,0,4,1,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,12,1,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,12,1,1,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,12,1,2,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,12,1,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,12,1,4,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,12,3,0,6,4,2,0,0,4,2,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.0685,0.038118019670114314,0.08402845927379787,,False,0.39999999999999997
+B: stabilizer SP,B,12,3,1,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.046499999999999986,0.028459420416354908,0.06342927295048417,,False,0.7999999999999999
+B: stabilizer SP,B,12,3,2,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,12,3,3,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,12,3,4,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,12,10,0,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,strasbourg,False,0.0,0.0,0.009399999999999999,0.15630065517830793,0.3022508038585209,,False,0.7999999999999999
+B: stabilizer SP,B,12,10,1,6,5,1,0,0,5,0,0,1,brisbane,resolved,4,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer SP,B,12,10,2,6,6,0,0,0,6,0,0,0,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,12,10,3,6,6,0,0,0,4,0,0,2,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer SP,B,12,10,4,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer POL,B,8,1,0,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.007837619592584,0.0039025364377699087,0.00894566948690545,,False,0.7999999999999999
+B: stabilizer POL,B,8,1,1,6,6,0,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,8,1,2,6,4,2,0,0,4,1,0,1,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.026250400549324815,0.013010891210341567,0.02951437083868169,,False,0.39999999999999997
+B: stabilizer POL,B,8,1,3,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.006093842984664644,0.0031067584048873748,0.007128049672225356,,False,0.7999999999999999
+B: stabilizer POL,B,8,1,4,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,8,3,0,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer POL,B,8,3,1,6,4,2,0,0,4,1,0,1,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.014508033875028525,0.012274559186038647,0.0278675486700799,,False,0.39999999999999997
+B: stabilizer POL,B,8,3,2,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer POL,B,8,3,3,6,1,5,0,0,1,4,0,1,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.18019962462806144,0.148879000095781,0.2902245072039802,,False,-0.7999999999999999
+B: stabilizer POL,B,8,3,4,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,8,10,0,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,1.0,0.011734163424124505,0.06543352767468136,0.13986529252823132,,False,0.7999999999999999
+B: stabilizer POL,B,8,10,1,6,6,0,0,0,3,0,0,3,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,8,10,2,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,8,10,3,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,8,10,4,6,5,1,0,0,4,1,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer POL,B,12,1,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,12,1,1,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer POL,B,12,1,2,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,12,1,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,12,1,4,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer POL,B,12,3,0,6,4,2,0,0,4,2,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.09978750594779895,0.06129548576089246,0.13163059389027632,,False,0.39999999999999997
+B: stabilizer POL,B,12,3,1,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.04857656539538879,0.033978730751967806,0.07525653855008274,,False,0.7999999999999999
+B: stabilizer POL,B,12,3,2,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer POL,B,12,3,3,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer POL,B,12,3,4,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,12,10,0,6,5,1,0,0,2,0,0,4,hanoi,resolved,4,True,True,strasbourg,False,0.0,1.0,0.006871435956444502,0.207799270000387,0.3802725543813211,,False,0.7999999999999999
+B: stabilizer POL,B,12,10,1,6,1,0,0,5,1,0,0,5,brisbane,resolved,2,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,
+B: stabilizer POL,B,12,10,2,6,6,0,0,0,4,0,0,2,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,12,10,3,6,6,0,0,0,4,0,0,2,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer POL,B,12,10,4,6,1,0,0,5,1,0,0,5,hanoi,resolved,2,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,
+B: stabilizer ABC,B,8,1,0,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.0006625000000000103,0.0002911354882320664,0.0006701395913413233,,False,0.7999999999999999
+B: stabilizer ABC,B,8,1,1,6,6,0,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer ABC,B,8,1,2,6,4,2,0,0,4,1,0,1,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.002787499999999943,0.0012244250202658015,0.0028153721846277957,,False,0.39999999999999997
+B: stabilizer ABC,B,8,1,3,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.00024999999999997247,0.00011013478158665782,0.0002535625538819808,,False,0.7999999999999999
+B: stabilizer ABC,B,8,1,4,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer ABC,B,8,3,0,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer ABC,B,8,3,1,6,4,2,0,0,4,2,0,0,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.014562500000000034,0.006943043046284916,0.01585983445872363,,False,0.39999999999999997
+B: stabilizer ABC,B,8,3,2,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer ABC,B,8,3,3,6,1,5,0,0,1,5,0,0,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.02895000000000003,0.013647583520060999,0.030936097456721545,,False,-0.7999999999999999
+B: stabilizer ABC,B,8,3,4,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.0013125000000000497,0.0005838301225546197,0.0013434153456416409,,False,0.7999999999999999
+B: stabilizer ABC,B,8,10,0,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,1.0,0.0023374999999998813,0.0017083663312453812,0.003925932146455979,,False,0.7999999999999999
+B: stabilizer ABC,B,8,10,1,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer ABC,B,8,10,2,6,3,3,0,0,3,0,0,3,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.19999999999999998
+B: stabilizer ABC,B,8,10,3,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,strasbourg,False,0.0,0.0,0.013449999999999962,0.009581134095071553,0.02181980410845008,,False,0.7999999999999999
+B: stabilizer ABC,B,8,10,4,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer ABC,B,12,1,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer ABC,B,12,1,1,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer ABC,B,12,1,2,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer ABC,B,12,1,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer ABC,B,12,1,4,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer ABC,B,12,3,0,6,4,2,0,0,4,2,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.0060749999999999416,0.0027045989084594196,0.0062082180114966246,,False,0.39999999999999997
+B: stabilizer ABC,B,12,3,1,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.007391666666666685,0.0033259607433339927,0.007629057506063686,,False,0.7999999999999999
+B: stabilizer ABC,B,12,3,2,6,4,2,0,0,4,1,0,1,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.0004166666666666208,0.00019319149869431035,0.00044474093840329854,,False,0.39999999999999997
+B: stabilizer ABC,B,12,3,3,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer ABC,B,12,3,4,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: stabilizer ABC,B,12,10,0,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,strasbourg,False,0.0,1.0,0.0019333333333331204,0.0013792422450576436,0.003170785042641233,,False,0.7999999999999999
+B: stabilizer ABC,B,12,10,1,6,3,3,0,0,3,0,0,3,brisbane,resolved,4,True,True,strasbourg,False,0.0,1.0,0.004325000000000134,0.0033637518063240335,0.007715407028602295,,False,0.19999999999999998
+B: stabilizer ABC,B,12,10,2,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,brisbane,False,0.0,1.0,0.0004333333333332856,0.00031567394539086524,0.0007266020177177923,,False,0.7999999999999999
+B: stabilizer ABC,B,12,10,3,6,5,1,0,0,4,0,0,2,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: stabilizer ABC,B,12,10,4,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,8,1,0,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.007083876407269263,0.0033852070858991223,0.007764427263423634,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,8,1,1,6,6,0,0,0,1,0,0,5,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,8,1,2,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.013937857147662935,0.006648885062242614,0.015193027116106372,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,8,1,3,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.011797711731020732,0.005703712276516698,0.013047417611838585,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,8,1,4,6,6,0,0,0,3,0,0,3,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,8,3,0,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,8,3,1,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,8,3,2,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,8,3,3,6,1,5,0,0,1,5,0,0,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.19645591788989658,0.14644493839172876,0.28623530664358654,,False,-0.7999999999999999
+B: exact SP (+sv fallback),B,8,3,4,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,8,10,0,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,1.0,0.0005388249968638903,0.0023622840503811915,0.005424593506632269,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,8,10,1,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,8,10,2,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,8,10,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,8,10,4,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,12,1,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,12,1,1,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,12,1,2,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,12,1,3,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,12,1,4,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,12,3,0,6,4,2,0,0,4,1,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.048761373841597955,0.027477186591244165,0.061308655340342355,,False,0.39999999999999997
+B: exact SP (+sv fallback),B,12,3,1,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.0508780979104928,0.030659044562098836,0.0681608443586681,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,12,3,2,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,12,3,3,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,12,3,4,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,12,10,0,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,strasbourg,False,0.0,0.0,0.011992048753558405,0.2172649675148839,0.39363373356402265,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,12,10,1,6,6,0,0,0,5,0,0,1,brisbane,resolved,4,True,True,brisbane,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,12,10,2,6,6,0,0,0,6,0,0,0,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact SP (+sv fallback),B,12,10,3,6,5,1,0,0,4,1,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact SP (+sv fallback),B,12,10,4,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,1,0,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.010693321242613685,0.005356456529016271,0.012257948653375816,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,1,1,6,6,0,0,0,2,0,0,4,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,8,1,2,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.019327667949264882,0.009650149489980143,0.021975238108909556,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,1,3,6,5,1,0,0,3,0,0,3,hanoi,resolved,4,True,True,sherbrooke,False,0.0,1.0,0.018301641595134033,0.0093103624762738,0.02120974335211001,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,1,4,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,8,3,0,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,3,1,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,3,2,6,5,1,0,0,4,1,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,3,3,6,1,5,0,0,1,5,0,0,hanoi,resolved,4,True,True,sherbrooke,False,0.0,0.0,0.2114375258385321,0.1808155788797145,0.3405461302036784,,False,-0.7999999999999999
+B: exact POL (+sv fallback),B,8,3,4,6,6,0,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,8,10,0,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,1.0,0.0025030447404284367,0.014069291209705126,0.031876619088432534,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,10,1,6,5,1,0,0,4,0,0,2,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,8,10,2,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,8,10,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,8,10,4,6,5,1,0,0,5,0,0,1,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,12,1,0,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,12,1,1,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,12,1,2,6,6,0,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,12,1,3,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,12,1,4,6,5,1,0,0,5,0,0,1,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,12,3,0,6,4,2,0,0,4,1,0,1,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.07608038978737985,0.047495989687291934,0.10359553661212884,,False,0.39999999999999997
+B: exact POL (+sv fallback),B,12,3,1,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,hanoi,False,0.0,0.0,0.0511285550603654,0.03508781483643589,0.0776150989748442,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,12,3,2,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,12,3,3,6,5,1,0,0,5,1,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,12,3,4,6,6,0,0,0,6,0,0,0,hanoi,resolved,4,True,True,hanoi,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,12,10,0,6,0,1,0,5,0,1,0,5,hanoi,resolved,2,True,True,strasbourg,False,0.0,0.0,0.008141571871955185,0.24285143388409458,0.4283258349746135,,False,
+B: exact POL (+sv fallback),B,12,10,1,6,0,0,0,6,0,0,0,6,brisbane,at_reference,0,False,False,,False,,,,,,,False,
+B: exact POL (+sv fallback),B,12,10,2,6,3,0,0,3,3,0,0,3,sherbrooke,resolved,3,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,1.0
+B: exact POL (+sv fallback),B,12,10,3,6,5,1,0,0,5,1,0,0,sherbrooke,resolved,4,True,True,sherbrooke,False,1.0,1.0,0.0,0.0,0.0,,False,0.7999999999999999
+B: exact POL (+sv fallback),B,12,10,4,6,0,0,0,6,0,0,0,6,hanoi,resolved,1,False,False,,False,,,,,,,False,

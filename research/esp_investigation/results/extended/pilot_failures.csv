@@ -1,0 +1,5 @@
+track,n,d,instance,backend,route,stage,error
+A,12,10,2,strasbourg,R1,exact_kraus_dm,skipped: 15 active qubits > dm_max_qubits 14
+A,12,10,3,sherbrooke,R1,exact_kraus_dm,skipped: 15 active qubits > dm_max_qubits 14
+B,12,10,2,strasbourg,R1,exact_kraus_dm,skipped: 16 active qubits > dm_max_qubits 14
+B,12,10,2,strasbourg,R1,dm_pauli,RuntimeError: skipped: 16 active qubits > dm_max_qubits 14

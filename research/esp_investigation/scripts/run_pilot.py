@@ -14,7 +14,9 @@ Per (track, cell, instance, backend):
 Writes results/pilot_circuits/, pilot_compiled_index.csv, pilot_ground_truth.csv,
 pilot_failures.csv. Analysis: pilot_analysis.py.
 
-Usage (repository root):  .venv/bin/python research/esp_investigation/scripts/run_pilot.py [--quick]
+Usage (repository root):  .venv/bin/python research/esp_investigation/scripts/run_pilot.py [--quick] [--config pilot|extended]
+The extended configuration (n 8, 12; d 1, 3, 10; 5 instances) writes to results/extended/ and adds a
+density-matrix qubit limit (14 active qubits) with a 10,000-shot statevector fallback (sampled_kraus_sv).
 """
 from __future__ import annotations
 
@@ -39,13 +41,22 @@ from mirror import (active_qubits, bootstrap_metrics, build_mirror, compile_unit
                     target_int, wilson)
 from twirled_noise import exact_noise_model, pauli_noise_model
 
-CONFIG = {
-    "widths": [4, 8], "depths": [10, 30], "instances": 2, "seed": 1, "shots": 10_000, "p1": 0.5, "p2": 0.5,
-    "sim_seed": 1, "check_shots": 200_000, "exact_floor": 1e-15, "resolved_count": 10,
-    "backends": [("FakeHanoiV2", "hanoi"), ("FakeBrisbane", "brisbane"),
-                 ("FakeSherbrooke", "sherbrooke"), ("FakeStrasbourg", "strasbourg")],
+CONFIGS = {
+    "pilot": {
+        "widths": [4, 8], "depths": [10, 30], "instances": 2, "seed": 1, "shots": 10_000, "p1": 0.5, "p2": 0.5,
+        "sim_seed": 1, "check_shots": 200_000, "check_max_n": 8, "exact_floor": 1e-15, "resolved_count": 10,
+        "dm_max_qubits": 14, "fallback_shots": 10_000, "out_dir": _env.RESULTS,
+    },
+    "extended": {
+        "widths": [8, 12], "depths": [1, 3, 10], "instances": 5, "seed": 1, "shots": 10_000, "p1": 0.5, "p2": 0.5,
+        "sim_seed": 1, "check_shots": 200_000, "check_max_n": 8, "exact_floor": 1e-15, "resolved_count": 10,
+        "dm_max_qubits": 14, "fallback_shots": 10_000, "out_dir": os.path.join(_env.RESULTS, "extended"),
+    },
 }
-RES = _env.RESULTS
+BACKENDS = [("FakeHanoiV2", "hanoi"), ("FakeBrisbane", "brisbane"),
+            ("FakeSherbrooke", "sherbrooke"), ("FakeStrasbourg", "strasbourg")]
+CONFIG = dict(CONFIGS["pilot"], backends=BACKENDS)
+RES = CONFIG["out_dir"]
 CIRC_DIR = os.path.join(RES, "pilot_circuits")
 _BACK: dict[str, dict] = {}
 
@@ -138,17 +149,32 @@ def process(track: str, n: int, d: int, inst: int, cls: str, folder: str, u, s, 
             "log10_ESP": esp["log10_ESP"], "ESP": esp["ESP"]}
     t_int = target_int(s)
     nm = exact_noise_model(cls)
-    try:
-        ex = exact_probabilities(sched, phys, nm, seed=CONFIG["sim_seed"])
-        out["truth"].append(truth_row(base, "exact_kraus_dm", probs_to_hist(ex["probs"], n, t_int), 0, True,
-                                      {"sim_time_s": ex["sim_time_s"], "sim_qubits": ex["sim_qubits"],
-                                       "sim_method": ex["sim_method"], "dropped_delays": ex["dropped_delays"]}))
-        log(f"exact dm {ex['sim_time_s']:.1f}s q={ex['sim_qubits']} SP={out['truth'][-1]['SP']:.4f} "
-            f"POL={out['truth'][-1]['POL']:.4f} ESP={esp['ESP']:.4f}")
-    except Exception as exc:
-        out["failures"].append({**key, "route": "R1", "stage": "exact_kraus_dm", "error": f"{type(exc).__name__}: {exc}"[:300]})
-        ex = None
-    if track == "A" and ex is not None:
+    n_active = len(active_qubits(sched))
+    base["active_qubits_sched"] = n_active
+    ex = None
+    if n_active <= CONFIG["dm_max_qubits"]:
+        try:
+            ex = exact_probabilities(sched, phys, nm, seed=CONFIG["sim_seed"])
+            out["truth"].append(truth_row(base, "exact_kraus_dm", probs_to_hist(ex["probs"], n, t_int), 0, True,
+                                          {"sim_time_s": ex["sim_time_s"], "sim_qubits": ex["sim_qubits"],
+                                           "sim_method": ex["sim_method"], "dropped_delays": ex["dropped_delays"]}))
+            log(f"exact dm {ex['sim_time_s']:.1f}s q={ex['sim_qubits']} SP={out['truth'][-1]['SP']:.4f} "
+                f"POL={out['truth'][-1]['POL']:.4f} ESP={esp['ESP']:.4f}")
+        except Exception as exc:
+            out["failures"].append({**key, "route": "R1", "stage": "exact_kraus_dm", "error": f"{type(exc).__name__}: {exc}"[:300]})
+    else:
+        out["failures"].append({**key, "route": "R1", "stage": "exact_kraus_dm",
+                                "error": f"skipped: {n_active} active qubits > dm_max_qubits {CONFIG['dm_max_qubits']}"})
+        log(f"exact dm skipped ({n_active} active qubits); statevector fallback")
+        try:
+            sh = sample_histogram(sched, phys, nm, CONFIG["fallback_shots"], "statevector", CONFIG["sim_seed"], s)
+            out["truth"].append(truth_row(base, "sampled_kraus_sv", sh["hist"], CONFIG["fallback_shots"], False,
+                                          {"sim_time_s": sh["sim_time_s"], "sim_qubits": sh["sim_qubits"],
+                                           "sim_method": sh["sim_method"]}))
+            log(f"statevector fallback {sh['sim_time_s']:.1f}s c={int(sh['hist'][0])} SP={out['truth'][-1]['SP']:.4f}")
+        except Exception as exc:
+            out["failures"].append({**key, "route": "R1", "stage": "sampled_kraus_sv", "error": f"{type(exc).__name__}: {exc}"[:300]})
+    if track == "A" and ex is not None and n <= CONFIG["check_max_n"]:
         try:
             sh = sample_histogram(sched, phys, nm, CONFIG["check_shots"], "density_matrix", CONFIG["sim_seed"] + 1, s)
             # full-distribution agreement in standard deviations (8.3 acceptance)
@@ -182,6 +208,8 @@ def process(track: str, n: int, d: int, inst: int, cls: str, folder: str, u, s, 
         except Exception as exc:
             out["failures"].append({**key, "route": "R1", "stage": "stabilizer_pauli", "error": f"{type(exc).__name__}: {exc}"[:300]})
         try:
+            if n_active > CONFIG["dm_max_qubits"]:
+                raise RuntimeError(f"skipped: {n_active} active qubits > dm_max_qubits {CONFIG['dm_max_qubits']}")
             exp = exact_probabilities(sched, phys, pauli_noise_model(cls), seed=CONFIG["sim_seed"])
             out["truth"].append(truth_row(base, "dm_pauli", probs_to_hist(exp["probs"], n, t_int), 0, True,
                                           {"sim_time_s": exp["sim_time_s"], "sim_qubits": exp["sim_qubits"],
@@ -190,11 +218,15 @@ def process(track: str, n: int, d: int, inst: int, cls: str, folder: str, u, s, 
             out["failures"].append({**key, "route": "R1", "stage": "dm_pauli", "error": f"{type(exc).__name__}: {exc}"[:300]})
 
 
-def main(quick: bool = False) -> None:
+def main(quick: bool = False, config: str = "pilot") -> None:
+    global CONFIG, RES, CIRC_DIR
+    CONFIG = dict(CONFIGS[config], backends=BACKENDS)
+    RES = CONFIG["out_dir"]
+    CIRC_DIR = os.path.join(RES, "pilot_circuits")
     os.makedirs(CIRC_DIR, exist_ok=True)
     cfg = dict(CONFIG)
     if quick:
-        cfg.update({"widths": [4], "depths": [10], "instances": 1})
+        cfg.update({"widths": [cfg["widths"][0]], "depths": [cfg["depths"][0]], "instances": 1})
     out = {"index": [], "truth": [], "failures": [], "circuits": []}
     t_start = time.perf_counter()
     for track in ("A", "B"):
@@ -229,4 +261,6 @@ def write(out: dict) -> None:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true", help="one cell, one instance (smoke test)")
-    main(ap.parse_args().quick)
+    ap.add_argument("--config", default="pilot", choices=sorted(CONFIGS), help="pilot (section 9) or extended")
+    a = ap.parse_args()
+    main(a.quick, a.config)
