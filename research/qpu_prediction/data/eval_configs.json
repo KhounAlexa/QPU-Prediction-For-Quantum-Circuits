@@ -1,0 +1,93 @@
+{
+  "split": {
+    "by": "circuit_id",
+    "group": "feature_group",
+    "stratify": [
+      "family",
+      "qbin"
+    ],
+    "fractions": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "seed": 20261211
+  },
+  "candidate_sets": {
+    "full7": [
+      "hanoi",
+      "brisbane",
+      "sherbrooke",
+      "strasbourg",
+      "torino",
+      "fez",
+      "boston"
+    ],
+    "no_boston": [
+      "hanoi",
+      "brisbane",
+      "sherbrooke",
+      "strasbourg",
+      "torino",
+      "fez"
+    ]
+  },
+  "selection_rule": "argmax of the predicted log10 ESP over the candidate set; for A the predicted class, restricted to the candidate set by taking the highest-probability candidate",
+  "inference_rule": "all candidates are scored; no ground-truth validity mask is used at inference; a pair with status no_finite_level counts as a wrong pick if chosen (its true ESP is 0)",
+  "metrics": {
+    "best_device_accuracy": "predicted best == true best (true best over finite targets of the candidate set)",
+    "tolerant_accuracy": "true log10 ESP of the chosen device >= best - 0.05 decades",
+    "top_k_accuracy": {
+      "k": [
+        2,
+        3
+      ]
+    },
+    "log_regret_decades": "log10 ESP(true best) - log10 ESP(chosen); +inf when the chosen pair is no_finite_level; report median, p90, max and the share of +inf",
+    "abs_regret": "10**y(best) - 10**y(chosen), on circuits with best ESP >= 0.01",
+    "majority_baseline": {
+      "full7": "boston",
+      "no_boston": "most frequent winner in the training split of the no_boston labels"
+    },
+    "minority_device": "recall of the true winner and regret on circuits whose true best is not the majority device",
+    "regression": [
+      "MAE per device",
+      "Spearman per device",
+      "per-circuit Spearman across candidates"
+    ],
+    "slices": [
+      "family",
+      "qbin",
+      "original gate-count bin"
+    ],
+    "uncertainty": "bootstrap over feature groups"
+  },
+  "unseen_device_C": {
+    "leave_one_device_out": {
+      "folds": [
+        "hanoi",
+        "brisbane",
+        "sherbrooke",
+        "strasbourg",
+        "torino",
+        "fez",
+        "boston"
+      ],
+      "inputs": "inputs_primary_unseen_device",
+      "test_circuits": "test split only; in-split variant reported alongside"
+    },
+    "leave_one_generation_out": {
+      "folds": [
+        "Falcon",
+        "Eagle",
+        "Heron"
+      ]
+    },
+    "excluded_inputs": [
+      "backend",
+      "meta_generation",
+      "meta_processor",
+      "meta_calibration_date"
+    ]
+  }
+}
