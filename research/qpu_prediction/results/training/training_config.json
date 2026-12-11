@@ -1,0 +1,52 @@
+{
+  "hp": {
+    "hidden": [
+      256,
+      256
+    ],
+    "dropout": 0.1,
+    "lr": 0.001,
+    "batch": 256,
+    "max_epochs": 300,
+    "patience": 20,
+    "huber_delta": 1.0,
+    "weight_decay": 0.0
+  },
+  "seeds": 3,
+  "majority": {
+    "full7": "boston",
+    "no_boston": "fez"
+  },
+  "candidate_sets": {
+    "full7": [
+      "hanoi",
+      "brisbane",
+      "sherbrooke",
+      "strasbourg",
+      "torino",
+      "fez",
+      "boston"
+    ],
+    "no_boston": [
+      "hanoi",
+      "brisbane",
+      "sherbrooke",
+      "strasbourg",
+      "torino",
+      "fez"
+    ]
+  },
+  "tolerance_decades": 0.05,
+  "inputs": {
+    "A": "50 circuit features",
+    "B": "50 circuit features",
+    "C": "50 circuit + 28 hardware features"
+  },
+  "loss": {
+    "A": "cross-entropy",
+    "B": "masked Huber (delta 1 decade) on raw log10 ESP",
+    "C": "masked Huber (delta 1 decade) on raw log10 ESP"
+  },
+  "early_stopping": "validation loss, patience 20",
+  "preprocessing": "fit on train split only"
+}
