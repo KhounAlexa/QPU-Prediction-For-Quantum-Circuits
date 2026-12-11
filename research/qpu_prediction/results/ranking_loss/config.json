@@ -1,0 +1,37 @@
+{
+  "hp": {
+    "hidden": [
+      256,
+      256
+    ],
+    "dropout": 0.1,
+    "lr": 0.001,
+    "batch": 256,
+    "max_epochs": 300,
+    "patience": 20,
+    "huber_delta": 1.0,
+    "weight_decay": 0.0
+  },
+  "lams": [
+    0.0,
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "seeds": 3,
+  "selected_lambda": {
+    "B_rank": 1.0,
+    "C_rank": 10.0
+  },
+  "C_batch_circuits": 36,
+  "ranking_loss": "logistic pairwise (softplus(-sign(dy) * dp)) over device pairs with finite targets and |dy| > 0.05 decades, per circuit, mean over valid pairs in the batch",
+  "selection_rule": "validation only: mean over seeds of strict best-device accuracy averaged over full7 and no_boston; smallest lam on ties",
+  "early_stopping": "combined validation loss of the run's own lam, patience 20",
+  "tolerance_decades": 0.05,
+  "majority": {
+    "full7": "boston",
+    "no_boston": "fez"
+  }
+}

@@ -108,8 +108,12 @@ Training behaviour: validation loss converged in 53 (A no_boston), 156 (A full7)
 
 ## 5. Summary
 
-On the full device set every approach, including the majority baseline, selects the best
-device for 99.5% of circuits and nothing can be distinguished. When Boston is unavailable,
+On the full device set Boston is the true best device for 99.45% of test circuits, so the
+majority baseline already reaches 0.9945 strict accuracy. Only A matches it (0.9950); B
+(0.888) and C (0.827) fall below it in strict accuracy because they mis-rank near-ties and
+occasionally pick never-winning Falcon/Eagle devices, although their tolerant accuracy (0.983
+and 0.943) and median regret (0) show that these errors cost almost nothing in ESP. The full
+set therefore separates the approaches only through such cheap errors. When Boston is unavailable,
 classification (A) selects best (0.82 strict, 0.85 tolerant, 0.17 decades p90 regret),
 multi-output regression (B) ranks best (Spearman 0.79, concordance 0.86) and selects second
 (0.74 / 0.83), and circuit-device regression (C) is third (0.65 / 0.79) with no benefit from
