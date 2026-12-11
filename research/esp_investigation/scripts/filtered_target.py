@@ -58,3 +58,46 @@ def validate_circuit(qc, Tf: Target, faulty: set) -> dict:
 def faulty_uses(qc, faulty: set) -> int:
     return sum(1 for i in qc.data
                if (i.operation.name, tuple(qc.find_bit(q).index for q in i.qubits)) in faulty)
+
+
+# ----------------------------------------------------------------------------- version 2 (idle-decay investigation)
+DIAGONAL_1Q = ("rz", "id", "delay")
+
+
+def unusable_qubits(T: Target) -> set[int]:
+    """Qubits with no usable single-qubit gate: every 1-qubit gate that is not diagonal (rz) or
+    the identity has error >= 1 or no calibration. The compiler cannot translate any
+    single-qubit rotation on such a qubit, so it must not be laid out or routed through
+    (Strasbourg qubit 72: x, sx, id all at error 1.0, rz and the ecr edges kept by version 1)."""
+    usable: set[int] = set()
+    for name in T.operation_names:
+        if name in NON_GATES or name in DIAGONAL_1Q:
+            continue
+        for qargs, props in T[name].items():
+            if qargs is not None and len(qargs) == 1 and props is not None and props.error is not None and props.error < 1:
+                usable.add(qargs[0])
+    return set(range(T.num_qubits)) - usable
+
+
+def filtered_target_v2(T: Target) -> Target:
+    """filtered_target plus: every entry (any instruction, any arity, either direction) that
+    touches a qubit of unusable_qubits(T) is removed, so the qubit is isolated and has no
+    instruction at all; the compiler can neither route through it nor place a logical qubit on it
+    (any gate there would be unsupported). Global (None-keyed) instructions are kept."""
+    bad = unusable_qubits(T)
+    new = Target(description=f"{T.description}-filtered-v2", num_qubits=T.num_qubits, dt=T.dt,
+                 granularity=T.granularity, min_length=T.min_length,
+                 pulse_alignment=T.pulse_alignment, acquire_alignment=T.acquire_alignment,
+                 qubit_properties=T.qubit_properties,
+                 concurrent_measurements=T.concurrent_measurements)
+    for name in T.operation_names:
+        op, entries = T.operation_from_name(name), T[name]
+        if None in entries:
+            new.add_instruction(op, name=name)
+            continue
+        keep = {q: p for q, p in entries.items()
+                if not (p is not None and p.error is not None and p.error >= 1)
+                and not (bad & set(q))}
+        if keep:
+            new.add_instruction(op, keep, name=name)
+    return new
