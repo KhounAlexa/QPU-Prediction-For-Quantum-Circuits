@@ -1,0 +1,66 @@
+candidate_set,strategy,backend,n_true_best,recall,picked
+full7,"all (O0-O3, baseline)",hanoi,0,,0
+full7,"all (O0-O3, baseline)",brisbane,0,,0
+full7,"all (O0-O3, baseline)",sherbrooke,0,,0
+full7,"all (O0-O3, baseline)",strasbourg,0,,0
+full7,"all (O0-O3, baseline)",torino,17,1.0,17
+full7,"all (O0-O3, baseline)",fez,1,1.0,1
+full7,"all (O0-O3, baseline)",boston,3245,1.0,3245
+full7,O2 only,hanoi,0,,0
+full7,O2 only,brisbane,0,,0
+full7,O2 only,sherbrooke,0,,0
+full7,O2 only,strasbourg,0,,0
+full7,O2 only,torino,17,0.7647058823529411,17
+full7,O2 only,fez,1,1.0,1
+full7,O2 only,boston,3245,0.9987673343605546,3245
+full7,O3 only,hanoi,0,,0
+full7,O3 only,brisbane,0,,0
+full7,O3 only,sherbrooke,0,,0
+full7,O3 only,strasbourg,0,,0
+full7,O3 only,torino,17,0.8823529411764706,22
+full7,O3 only,fez,1,1.0,1
+full7,O3 only,boston,3245,0.9978428351309707,3240
+full7,O2+O3,hanoi,0,,0
+full7,O2+O3,brisbane,0,,0
+full7,O2+O3,sherbrooke,0,,0
+full7,O2+O3,strasbourg,0,,0
+full7,O2+O3,torino,17,0.8823529411764706,22
+full7,O2+O3,fez,1,1.0,1
+full7,O2+O3,boston,3245,0.9978428351309707,3240
+full7,device-specific,hanoi,0,,0
+full7,device-specific,brisbane,0,,0
+full7,device-specific,sherbrooke,0,,0
+full7,device-specific,strasbourg,0,,0
+full7,device-specific,torino,17,0.8823529411764706,22
+full7,device-specific,fez,1,1.0,2
+full7,device-specific,boston,3245,0.9975346687211094,3239
+no_boston,"all (O0-O3, baseline)",hanoi,0,,0
+no_boston,"all (O0-O3, baseline)",brisbane,0,,0
+no_boston,"all (O0-O3, baseline)",sherbrooke,0,,0
+no_boston,"all (O0-O3, baseline)",strasbourg,0,,0
+no_boston,"all (O0-O3, baseline)",torino,1379,1.0,1379
+no_boston,"all (O0-O3, baseline)",fez,1884,1.0,1884
+no_boston,O2 only,hanoi,0,,1
+no_boston,O2 only,brisbane,0,,0
+no_boston,O2 only,sherbrooke,0,,0
+no_boston,O2 only,strasbourg,0,,0
+no_boston,O2 only,torino,1379,0.7454677302393038,1226
+no_boston,O2 only,fez,1884,0.8943736730360934,2036
+no_boston,O3 only,hanoi,0,,6
+no_boston,O3 only,brisbane,0,,0
+no_boston,O3 only,sherbrooke,0,,0
+no_boston,O3 only,strasbourg,0,,0
+no_boston,O3 only,torino,1379,0.9405366207396664,1552
+no_boston,O3 only,fez,1884,0.8614649681528662,1705
+no_boston,O2+O3,hanoi,0,,0
+no_boston,O2+O3,brisbane,0,,0
+no_boston,O2+O3,sherbrooke,0,,0
+no_boston,O2+O3,strasbourg,0,,0
+no_boston,O2+O3,torino,1379,0.990572878897752,1385
+no_boston,O2+O3,fez,1884,0.9899150743099787,1878
+no_boston,device-specific,hanoi,0,,1
+no_boston,device-specific,brisbane,0,,0
+no_boston,device-specific,sherbrooke,0,,2
+no_boston,device-specific,strasbourg,0,,0
+no_boston,device-specific,torino,1379,0.8897751994198695,1509
+no_boston,device-specific,fez,1884,0.8487261146496815,1751
