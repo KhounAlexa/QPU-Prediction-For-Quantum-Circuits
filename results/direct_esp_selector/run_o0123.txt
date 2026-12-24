@@ -1,0 +1,94 @@
+
+circuit bell_2q: 2 qubits, depth 2, 2 gates (1 two-qubit), ops {'cx': 1, 'h': 1}
+rank QPU              tech            config                        depth   gates     2q        ESP   log10ESP   duration  compile      esp status           equiv     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   1 fake_boston      superconducting qiskit_O2_seed42                  6       9      1  9.951e-01     -0.002     2.3 us   0.017s 0.000328s ok               ok        
+   2 fake_fez         superconducting qiskit_O3_seed42                  6       9      1  9.893e-01     -0.005     1.7 us   0.013s 0.000254s ok               ok        
+   3 ionq_forte_1     trapped_ion     qiskit_O0_seed42+ionq_rewrite      7      13      1  9.837e-01     -0.007    1.73 ms   0.017s 0.000113s ok               ok        
+   4 fake_hanoi       superconducting qiskit_O2_seed42                  4       4      1  9.835e-01     -0.007     1.2 us   0.006s 0.000069s ok               ok        
+   5 ionq_aria_1      trapped_ion     qiskit_O0_seed42+ionq_rewrite      6       7      1  9.822e-01     -0.008    1.27 ms   0.012s 0.000071s ok               ok        
+   6 fake_sherbrooke  superconducting qiskit_O3_seed42                  5       7      1  9.822e-01     -0.008     1.9 us   0.011s 0.000104s ok               ok        
+   7 fake_torino      superconducting qiskit_O3_seed42                  6       9      1  9.774e-01     -0.010     1.7 us   0.012s 0.000835s ok               ok        
+   8 fake_brisbane    superconducting qiskit_O3_seed42                  5       7      1  9.749e-01     -0.011     2.1 us   0.011s 0.000094s ok               ok        
+   9 fake_strasbourg  superconducting qiskit_O3_seed42                  9      15      1  9.701e-01     -0.013     2.4 us   0.011s 0.000130s ok               ok        
+recommended: fake_boston  (cross-technology ranking: ['ionq_aria_1', 'ionq_forte_1'] are scored from published device averages, the IBM devices from per-qubit snapshots; compare with the assumptions listed in those profiles)
+end-to-end selection time: 1.72 s (estimates only, nothing executed)
+
+circuit ghz_chain_6q: 6 qubits, depth 6, 6 gates (5 two-qubit), ops {'cx': 5, 'h': 1}
+rank QPU              tech            config                        depth   gates     2q        ESP   log10ESP   duration  compile      esp status           equiv     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   1 fake_boston      superconducting qiskit_O2_seed42                 18      33      5  9.672e-01     -0.014     2.7 us   0.014s 0.000438s ok               ok        
+   2 ionq_aria_1      trapped_ion     qiskit_O0_seed42+ionq_rewrite     18      27      5  9.173e-01     -0.037    4.75 ms   0.013s 0.000171s ok               ok        
+   3 ionq_forte_1     trapped_ion     qiskit_O0_seed42+ionq_rewrite     23      53      5  9.171e-01     -0.038    7.09 ms   0.031s 0.000299s ok               ok        
+   4 fake_fez         superconducting qiskit_O3_seed42                 18      33      5  9.073e-01     -0.042     2.1 us   0.015s 0.000226s ok               ok        
+   5 fake_sherbrooke  superconducting qiskit_O3_seed42                 22      48      5  8.067e-01     -0.093     4.3 us   0.015s 0.000339s ok               ok        
+   6 fake_strasbourg  superconducting qiskit_O2_seed42                 16      36      5  7.560e-01     -0.121     5.1 us   0.012s 0.000424s ok               ok        
+   7 fake_hanoi       superconducting qiskit_O1_seed42                  8       8      5  7.539e-01     -0.123     2.5 us   0.005s 0.000094s ok               ok        
+   8 fake_torino      superconducting qiskit_O2_seed42                 18      33      5  7.443e-01     -0.128     2.1 us   0.012s 0.000391s ok               ok        
+   9 fake_brisbane    superconducting qiskit_O2_seed42                 16      37      5  6.948e-01     -0.158     4.8 us   0.012s 0.000354s ok               ok        
+recommended: fake_boston  (cross-technology ranking: ['ionq_aria_1', 'ionq_forte_1'] are scored from published device averages, the IBM devices from per-qubit snapshots; compare with the assumptions listed in those profiles)
+end-to-end selection time: 3.34 s (estimates only, nothing executed)
+
+circuit qaoa_ring_16q_p2: 16 qubits, depth 35, 80 gates (32 two-qubit), ops {'h': 16, 'rx': 32, 'rzz': 32}
+rank QPU              tech            config                        depth   gates     2q        ESP   log10ESP   duration  compile      esp status           equiv     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   1 fake_boston      superconducting qiskit_O1_seed42                457     694    136  3.170e-01     -0.499    16.3 us   0.052s 0.004485s ok               skipped: 19 qubits > 10
+   2 ionq_aria_1      trapped_ion     qiskit_O2_seed42+ionq_rewrite    229     353     64  2.285e-01     -0.641   60.68 ms   0.231s 0.001612s ok               skipped: 16 qubits > 10
+   3 ionq_forte_1     trapped_ion     qiskit_O0_seed42+ionq_rewrite    259     451     64  1.978e-01     -0.704   86.15 ms   0.263s 0.001832s ok               skipped: 16 qubits > 10
+   4 fake_torino      superconducting qiskit_O3_seed42                356     656    139  4.237e-02     -1.373    16.0 us   0.052s 0.003127s ok               skipped: 16 qubits > 10
+   5 fake_fez         superconducting qiskit_O0_seed42                560    1012    172  2.112e-02     -1.675    17.9 us   0.013s 0.004904s ok               skipped: 16 qubits > 10
+   6 fake_hanoi       superconducting qiskit_O2_seed42                206     442    129  6.786e-06     -5.168    42.2 us   0.025s 0.002175s ok               skipped: 16 qubits > 10
+   7 fake_brisbane    superconducting qiskit_O0_seed42                912    2168    184  3.636e-07     -6.439   113.1 us   0.014s 0.010859s ok               skipped: 16 qubits > 10
+   8 fake_sherbrooke  superconducting qiskit_O2_seed42                538     939    122  4.336e-08     -7.363    72.5 us   0.051s 0.004918s ok               skipped: 23 qubits > 10
+   9 fake_strasbourg  superconducting qiskit_O0_seed42                930    2156    184  9.652e-12    -11.015   113.7 us   0.012s 0.010994s ok               skipped: 16 qubits > 10
+recommended: fake_boston  (cross-technology ranking: ['ionq_aria_1', 'ionq_forte_1'] are scored from published device averages, the IBM devices from per-qubit snapshots; compare with the assumptions listed in those profiles)
+end-to-end selection time: 7.65 s (estimates only, nothing executed)
+
+circuit qft_8q: 8 qubits, depth 16, 40 gates (32 two-qubit), ops {'cp': 28, 'h': 8, 'swap': 4}
+rank QPU              tech            config                        depth   gates     2q        ESP   log10ESP   duration  compile      esp status           equiv     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   1 fake_boston      superconducting qiskit_O2_seed42                186     463    101  7.616e-01     -0.118     9.2 us   0.022s 0.002238s ok               ok        
+   2 ionq_forte_1     trapped_ion     qiskit_O2_seed42+ionq_rewrite    107     416     56  6.280e-01     -0.202   35.23 ms   0.407s 0.003339s ok               ok        
+   3 ionq_aria_1      trapped_ion     qiskit_O2_seed42+ionq_rewrite    107     304     56  5.333e-01     -0.273   26.53 ms   0.259s 0.001277s ok               ok        
+   4 fake_fez         superconducting qiskit_O2_seed42                186     464    101  4.681e-01     -0.330     9.0 us   0.021s 0.002376s ok               ok        
+   5 fake_torino      superconducting qiskit_O2_seed42                200     442     95  3.990e-01     -0.399     8.9 us   0.021s 0.002093s ok               ok        
+   6 fake_hanoi       superconducting qiskit_O3_seed42                104     263     85  2.038e-01     -0.691    14.8 us   0.014s 0.001564s ok               ok        
+   7 fake_sherbrooke  superconducting qiskit_O2_seed42                358     773    105  9.734e-02     -1.012    46.7 us   0.022s 0.004307s ok               ok        
+   8 fake_brisbane    superconducting qiskit_O1_seed42                331     863    149  5.631e-02     -1.249    69.0 us   0.019s 0.005471s ok               ok        
+   9 fake_strasbourg  superconducting qiskit_O2_seed42                357     808    105  3.096e-02     -1.509    56.6 us   0.023s 0.004286s ok               ok        
+recommended: fake_boston  (cross-technology ranking: ['ionq_aria_1', 'ionq_forte_1'] are scored from published device averages, the IBM devices from per-qubit snapshots; compare with the assumptions listed in those profiles)
+end-to-end selection time: 36.68 s (estimates only, nothing executed)
+
+circuit random_layered_12q_d10: 12 qubits, depth 16, 86 gates (26 two-qubit), ops {'cx': 26, 'u': 60}
+rank QPU              tech            config                        depth   gates     2q        ESP   log10ESP   duration  compile      esp status           equiv     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   1 ionq_forte_1     trapped_ion     qiskit_O0_seed42+ionq_rewrite     39     212     26  7.578e-01     -0.120   12.45 ms   0.297s 0.000895s ok               skipped: 12 qubits > 10
+   2 fake_boston      superconducting qiskit_O3_seed42                135     461     91  7.363e-01     -0.133     7.0 us   0.028s 0.002259s ok               skipped: 12 qubits > 10
+   3 ionq_aria_1      trapped_ion     qiskit_O0_seed42+ionq_rewrite     35     182     26  7.035e-01     -0.153    8.91 ms   0.076s 0.000837s ok               skipped: 12 qubits > 10
+   4 fake_fez         superconducting qiskit_O2_seed42                129     480     91  3.288e-01     -0.483     6.8 us   0.022s 0.002663s ok               skipped: 13 qubits > 10
+   5 fake_torino      superconducting qiskit_O2_seed42                118     502     98  3.279e-01     -0.484     5.9 us   0.018s 0.002358s ok               skipped: 13 qubits > 10
+   6 fake_hanoi       superconducting qiskit_O2_seed42                 96     347     91  6.933e-02     -1.159    17.5 us   0.013s 0.001701s ok               skipped: 12 qubits > 10
+   7 fake_brisbane    superconducting qiskit_O2_seed42                206     721     90  5.193e-02     -1.285    36.2 us   0.019s 0.003963s ok               skipped: 12 qubits > 10
+   8 fake_strasbourg  superconducting qiskit_O1_seed42                190     705    107  3.677e-02     -1.435    37.4 us   0.016s 0.003651s ok               skipped: 13 qubits > 10
+   9 fake_sherbrooke  superconducting qiskit_O1_seed42                184     707    107  2.307e-02     -1.637    30.5 us   0.017s 0.004048s ok               skipped: 13 qubits > 10
+recommended: ionq_forte_1  (cross-technology ranking: ['ionq_aria_1', 'ionq_forte_1'] are scored from published device averages, the IBM devices from per-qubit snapshots; compare with the assumptions listed in those profiles)
+end-to-end selection time: 7.22 s (estimates only, nothing executed)
+
+circuit random_layered_25q_d3: 25 qubits, depth 6, 50 gates (16 two-qubit), ops {'cx': 16, 'u': 34}
+rank QPU              tech            config                        depth   gates     2q        ESP   log10ESP   duration  compile      esp status           equiv     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+   1 fake_boston      superconducting qiskit_O3_seed42                 18     181     16  8.310e-01     -0.080     2.6 us   0.093s 0.001123s ok               skipped: 25 qubits > 10
+   2 ionq_forte_1     trapped_ion     qiskit_O0_seed42+ionq_rewrite     15     181     16  7.551e-01     -0.122    4.41 ms   0.075s 0.000795s ok               skipped: 25 qubits > 10
+   3 ionq_aria_1      trapped_ion     qiskit_O0_seed42+ionq_rewrite     14     136     16  7.315e-01     -0.136    3.29 ms   0.049s 0.000557s ok               skipped: 25 qubits > 10
+   4 fake_fez         superconducting qiskit_O3_seed42                 18     181     16  7.162e-01     -0.145     2.0 us   0.079s 0.001060s ok               skipped: 25 qubits > 10
+   5 fake_hanoi       superconducting qiskit_O3_seed42                 17     149     16  4.717e-01     -0.326     2.0 us   0.044s 0.000765s ok               skipped: 25 qubits > 10
+   6 fake_torino      superconducting qiskit_O3_seed42                 18     181     16  4.536e-01     -0.343     2.0 us   0.078s 0.000992s ok               skipped: 25 qubits > 10
+   7 fake_sherbrooke  superconducting qiskit_O2_seed42                 21     229     16  3.685e-01     -0.434     3.2 us   0.019s 0.001219s ok               skipped: 25 qubits > 10
+   8 fake_brisbane    superconducting qiskit_O3_seed42                 21     224     16  3.178e-01     -0.498     3.7 us   0.079s 0.001235s ok               skipped: 25 qubits > 10
+   9 fake_strasbourg  superconducting qiskit_O3_seed42                 21     212     16  2.864e-01     -0.543     4.0 us   0.085s 0.001123s ok               skipped: 25 qubits > 10
+recommended: fake_boston  (cross-technology ranking: ['ionq_aria_1', 'ionq_forte_1'] are scored from published device averages, the IBM devices from per-qubit snapshots; compare with the assumptions listed in those profiles)
+end-to-end selection time: 2.87 s (estimates only, nothing executed)
+
+real	1m0.442s
+user	1m6.511s
+sys	0m3.970s

@@ -1,0 +1,87 @@
+{
+ "device": "ionq_forte_1",
+ "display_name": "IonQ Forte-1",
+ "vendor": "IonQ",
+ "technology": "trapped_ion",
+ "qubit_species": "171Yb+",
+ "num_qubits": 36,
+ "native_gates": [
+  "gpi",
+  "gpi2",
+  "zz"
+ ],
+ "connectivity": {
+  "type": "all_to_all",
+  "note": "'Any qubit in the system can be directly entangled with any other qubit.' (ionq.com/quantum-systems/forte)"
+ },
+ "availability": "Available (docs.ionq.com/user-manual/backends; AWS Braket device Forte-1; Azure ionq.qpu.forte-1, 36 qubits).",
+ "calibration_date": "undated product-page figures, read 2026-12-24; gate durations from IonQ-authored papers (2024-11, 2025-06)",
+ "source": {
+  "name": "IonQ public product pages + IonQ-authored papers for gate durations",
+  "kind": "published device-wide averages/medians (no API access, no hardware access)",
+  "read_on": "2026-12-24",
+  "urls": [
+   "https://ionq.com/quantum-systems/forte",
+   "https://ionq.com/quantum-systems/compare",
+   "https://arxiv.org/abs/2506.07866",
+   "https://quantum-journal.org/papers/q-2024-11-07-1516/",
+   "https://docs.ionq.com/guides/getting-started-with-native-gates"
+  ]
+ },
+ "units": {
+  "error": "probability (1 - fidelity), device-wide average",
+  "duration": "s",
+  "T1": "s",
+  "T2": "s"
+ },
+ "values_are": "average",
+ "averages": {
+  "gate_1q": {
+   "error": 0.0002,
+   "duration": 0.00013,
+   "error_source": "ionq.com/quantum-systems/forte: '1Q gate error is about two parts in ten thousand (0.02%)' (Clifford RB); compare page: 1QG fidelity 99.98%.",
+   "duration_source": "arXiv:2506.07866 (IonQ co-authored, 36-qubit Forte): 'around 130 microseconds for single-qubit gates'. The 2024 IonQ paper (30-qubit configuration) gives 110 \u00b5s. No product-page or partner-page value exists."
+  },
+  "gate_2q": {
+   "error": 0.004,
+   "duration": 0.00095,
+   "error_source": "ionq.com/quantum-systems/forte: '2Q gate error is about forty parts in ten thousand (0.4%)' (direct randomized benchmarking); compare page: 2QG fidelity 99.6%. arXiv:2506.07866 reports a median DRB fidelity of 99.3% at execution time.",
+   "duration_source": "arXiv:2506.07866: 'around 950 microseconds for the two-qubit ZZ gates'. The 2024 IonQ paper gives an average ZZ duration of about 900 \u00b5s (range 770-1103 \u00b5s). No product-page or partner-page value exists."
+  },
+  "spam": {
+   "error": 0.005,
+   "error_source": "ionq.com/quantum-systems/forte: 'SPAM error is about fifty parts in ten thousand (0.5%)'; 2024 IonQ paper: 'average SPAM error is measured to be 0.5% on each qubit'. Combined state-preparation-and-measurement figure."
+  },
+  "readout": {
+   "duration": null,
+   "note": "not published (see unavailable)"
+  },
+  "coherence": {
+   "T1": 10.0,
+   "T2": 1.0,
+   "source": "ionq.com/quantum-systems/forte 'T1 & T2 time: 10-100s, ~1s'. T1 stored as the lower bound of the published range."
+  }
+ },
+ "unavailable": [
+  "per-qubit T1 and T2 (only the combined statement '10-100 s, ~1 s' is published)",
+  "per-qubit single-qubit gate fidelity and per-pair two-qubit gate fidelity (API characterization schema defines only fidelity.spam; connectivity is the only per-qubit field)",
+  "readout (measurement) duration: no public value; the API has a timing.readout field whose value is not published",
+  "qubit reset time",
+  "characterization date of the product-page figures (undated)",
+  "separate state-preparation and measurement errors (only the combined SPAM error is published)",
+  "gate durations on any IonQ product page or partner page (paper values used, see duration_source)"
+ ],
+ "assumptions": [
+  "Uniform device: the published device-wide averages are applied to every qubit and every ordered qubit pair. values_are = 'average' marks this; IonQ's own characterization API returns scalars for 1q, 2q, spam, t1, t2 (no per-qubit data).",
+  "SPAM error is used as the per-qubit measurement error of the ESP formula. Justification: IBM's readout_error in the superconducting profiles is itself the assignment error of a prepare-then-measure experiment (prob_meas0_prep1 / prob_meas1_prep0), i.e. also a combined state-preparation-and-measurement figure, so the two are the comparable quantity. No readout-only fidelity is published by IonQ.",
+  "Idle decay uses min(T1, T2) = T2 = 1 s. T1 is stored as the lower bound (10 s) of the published range '10-100 s'; any value in that range gives the same min(T1, T2).",
+  "Readout duration is unknown and left null. When every active qubit is measured at the end with the same (unknown) readout duration, the idle time of every qubit is independent of that duration, so the ESP value is exact without it; only the reported execution duration excludes readout (flagged in the results). Circuits that measure only part of the active qubits are reported unscorable on this device.",
+  "The two-qubit gate error applies to every ms/zz use regardless of its angle; IonQ publishes one 2Q figure (fully entangling gate, randomized benchmarking).",
+  "Single-qubit gate duration applies to both GPi and GPi2.",
+  "Gate durations are taken from IonQ-authored papers describing the 36-qubit Forte at the time of those experiments, not from a dated characterization snapshot."
+ ],
+ "notes": [
+  "Native gates: GPi(phi), GPi2(phi), ZZ(theta); parameters in turns (docs.ionq.com native-gates guide)."
+ ],
+ "snapshot_hash": "61635f3431360bc7da2a0c194d0aaf3a3a932e36e3ea4c3d927d4479332dc2c2"
+}

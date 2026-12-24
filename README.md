@@ -44,3 +44,41 @@ Steps 2 to 5 take minutes. Step 1 takes about 5 hours per backend for 21k circui
 
 Hanoi, Brisbane, Sherbrooke, Strasbourg, Torino, Fez, Boston. Nighthawk was dropped because its
 calibration values are placeholders.
+
+## Direct-ESP QPU selector (prototype, branch `prototype/direct-esp-selector`)
+
+A heuristic selector that recommends a QPU for one input circuit by compiling it for every
+candidate device and computing ESP directly from the stored calibration profiles. No model, no
+database, no hardware execution. Code in `direct_esp_selector/`, profiles in `qpu_profiles/`,
+tests in `tests/`, sample circuits in `sample_circuits/`, results and the findings report in
+`results/direct_esp_selector/` and `prototype_report.md`.
+
+    uv venv .venv --python 3.12
+    uv pip install qiskit qiskit-ibm-runtime qiskit-aer qiskit-ionq pandas numpy pytest qiskit-qasm3-import
+    .venv/bin/python -m direct_esp_selector.build_profiles          # (re)export the IBM profiles
+    .venv/bin/python -m direct_esp_selector.make_sample_circuits     # sample circuits
+    .venv/bin/python -m direct_esp_selector.cli sample_circuits/qft_8q.qasm --out results/direct_esp_selector
+    .venv/bin/python -m pytest tests -q
+
+CLI options: `--levels 2 3` (IBM Qiskit levels, default O2+O3), `--ionq-levels 2` (IonQ, default O2
+with and without the qiskit-ionq rewrite pass), `--qpus` (subset of profiles), `--filter-faulty`
+(compile against a target with the error-1.0 entries removed), `--no-equiv`, `--out`, `--tag`.
+
+Pipeline per circuit: load OpenQASM 2/3 -> width, depth, gate counts -> per device: compatibility
+(qubit count, unsupported or opaque operations, control flow, mid-circuit measurement on IonQ) ->
+compile (IBM: Qiskit O2 and O3, seed 42; IonQ: Qiskit O2 to GPi/GPi2/MS or GPi/GPi2/ZZ with and
+without the qiskit-ionq native rewrite passes) -> native-gate check and, up to 10 active qubits,
+unitary equivalence check -> log-space ESP -> best configuration per QPU -> rank by log10 ESP.
+Output: terminal table, `<circuit>_ranking.csv` and `<circuit>.json` (all configurations, timings,
+profile snapshot hashes, incompatible and unscorable devices with reasons).
+
+Scoring status: `ok`, `underflow` (ESP is 0.0 in float64 but log10 ESP is finite and used for
+ranking), `calibration_zero` (a used gate has error 1.0, the formula gives exactly 0), `unscorable`
+(a used entry has no calibration; nothing is substituted).
+
+Profiles: `qpu_profiles/superconducting/fake_*.json` are exact per-qubit, per-gate exports of the
+qiskit-ibm-runtime fake backends (`values_are: individual`); `qpu_profiles/trapped_ion/ionq_*.json`
+hold the published device-wide averages of IonQ Aria-1 and Forte-1 with a source for every number,
+the list of unpublished fields and the assumptions used (`values_are: average`). Every profile
+carries a snapshot hash that is checked on load; the compile Target is built from the loaded
+profile, so compilation and scoring always see the same snapshot.

@@ -1,0 +1,85 @@
+{
+ "device": "ionq_aria_1",
+ "display_name": "IonQ Aria-1",
+ "vendor": "IonQ",
+ "technology": "trapped_ion",
+ "qubit_species": "171Yb+",
+ "num_qubits": 25,
+ "native_gates": [
+  "gpi",
+  "gpi2",
+  "ms"
+ ],
+ "connectivity": {
+  "type": "all_to_all",
+  "note": "'All-to-all qubit connectivity' (ionq.com/quantum-systems/aria)"
+ },
+ "availability": "RETIRED: ionq.com/quantum-systems/aria shows 'Retired in 2026'; docs.ionq.com/user-manual/backends lists Aria 1 as Retired; AWS Braket no longer lists an Aria device; Azure Quantum still lists ionq.qpu.aria-1 (page updated 2026-08-29).",
+ "calibration_date": "undated product-page figures, read 2026-12-24",
+ "source": {
+  "name": "IonQ public product page + Azure Quantum IonQ provider page",
+  "kind": "published device-wide averages (no API access, no hardware access)",
+  "read_on": "2026-12-24",
+  "urls": [
+   "https://ionq.com/quantum-systems/aria",
+   "https://learn.microsoft.com/en-us/azure/quantum/provider-ionq",
+   "https://ionq.com/resources/ionq-aria-practical-performance",
+   "https://docs.ionq.com/guides/getting-started-with-native-gates"
+  ]
+ },
+ "units": {
+  "error": "probability (1 - fidelity), device-wide average",
+  "duration": "s",
+  "T1": "s",
+  "T2": "s"
+ },
+ "values_are": "average",
+ "averages": {
+  "gate_1q": {
+   "error": 0.0006,
+   "duration": 0.000135,
+   "error_source": "ionq.com/quantum-systems/aria: '1-Qubit gate error 0.06%' (1Q Clifford randomized benchmarking error rate). Azure page gives 99.95% average fidelity (SPAM corrected); ionq.com/resources/ionq-aria-practical-performance (21-qubit configuration, 2025-01-08) gives 0.05%.",
+   "duration_source": "Azure 'System timing' table: 'Single-qubit gate 135 \u00b5s' (average); same value in ionq.com/resources/ionq-aria-practical-performance '1-Qubit Gate Speed: 135 \u00b5s'."
+  },
+  "gate_2q": {
+   "error": 0.006,
+   "duration": 0.0006,
+   "error_source": "ionq.com/quantum-systems/aria: '2-Qubit gate error 0.6%' (concatenated Molmer-Sorensen gate technique). Azure page gives 99.6% average fidelity (not SPAM corrected); the 2025-01-08 resource page gives 0.4%.",
+   "duration_source": "Azure 'System timing' table: 'Two-qubit gate 600 \u00b5s'; same value in the resource page '2-Qubit Gate Speed: 600 \u00b5s'."
+  },
+  "spam": {
+   "error": 0.0039,
+   "error_source": "ionq.com/quantum-systems/aria: 'SPAM error ... 0.39%' ('The average error introduced during state preparation and measurement'); Azure: SPAM 99.61%. Combined state-preparation-and-measurement figure."
+  },
+  "readout": {
+   "duration": null,
+   "note": "not published (see unavailable)"
+  },
+  "coherence": {
+   "T1": 10.0,
+   "T2": 1.0,
+   "source": "ionq.com/quantum-systems/aria 'T1 & T2 time: 10-100s, ~1s'; Azure 'T1 10-100 s', 'T2 1 s'. T1 stored as the lower bound of the published range."
+  }
+ },
+ "unavailable": [
+  "per-qubit T1 and T2 (only the combined statement '10-100 s, ~1 s' is published)",
+  "per-qubit single-qubit gate fidelity and per-pair two-qubit gate fidelity (API characterization schema defines only fidelity.spam; connectivity is the only per-qubit field)",
+  "readout (measurement) duration: no public value; the API has a timing.readout field whose value is not published",
+  "qubit reset time",
+  "characterization date of the product-page figures (undated)",
+  "separate state-preparation and measurement errors (only the combined SPAM error is published)"
+ ],
+ "assumptions": [
+  "Uniform device: the published device-wide averages are applied to every qubit and every ordered qubit pair. values_are = 'average' marks this; IonQ's own characterization API returns scalars for 1q, 2q, spam, t1, t2 (no per-qubit data).",
+  "SPAM error is used as the per-qubit measurement error of the ESP formula. Justification: IBM's readout_error in the superconducting profiles is itself the assignment error of a prepare-then-measure experiment (prob_meas0_prep1 / prob_meas1_prep0), i.e. also a combined state-preparation-and-measurement figure, so the two are the comparable quantity. No readout-only fidelity is published by IonQ.",
+  "Idle decay uses min(T1, T2) = T2 = 1 s. T1 is stored as the lower bound (10 s) of the published range '10-100 s'; any value in that range gives the same min(T1, T2).",
+  "Readout duration is unknown and left null. When every active qubit is measured at the end with the same (unknown) readout duration, the idle time of every qubit is independent of that duration, so the ESP value is exact without it; only the reported execution duration excludes readout (flagged in the results). Circuits that measure only part of the active qubits are reported unscorable on this device.",
+  "The two-qubit gate error applies to every ms/zz use regardless of its angle; IonQ publishes one 2Q figure (fully entangling gate, randomized benchmarking).",
+  "Single-qubit gate duration applies to both GPi and GPi2."
+ ],
+ "notes": [
+  "Native gates: GPi(phi), GPi2(phi), MS(phi0, phi1, theta); parameters in turns (docs.ionq.com native-gates guide).",
+  "Product-page 1Q/2Q/SPAM figures and Azure figures differ slightly and neither is dated; the product page values are used."
+ ],
+ "snapshot_hash": "a29531ec7f43472f39f2897875ee8076f47bb898dae33f400f01039ebb0d681a"
+}
