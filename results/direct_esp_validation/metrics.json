@@ -1,0 +1,1389 @@
+{
+ "per_circuit": [
+  {
+   "circuit": "ghz_chain_2q",
+   "family": "ghz_chain",
+   "n_qubits": 2,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9999965499754507,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9333333333333332,
+    "kendall": 0.8333333333333334,
+    "pairwise_agreement": 0.9166666666666666,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.41666666666666663,
+    "kendall": 0.3333333333333333,
+    "pairwise_agreement": 0.6666666666666666,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.5357142857142858,
+    "kendall": 0.4285714285714286,
+    "pairwise_agreement": 0.7142857142857143,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 1.3974621868692338,
+   "simulation_time_s": 30.122860263567418
+  },
+  {
+   "circuit": "ghz_chain_5q",
+   "family": "ghz_chain",
+   "n_qubits": 5,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9999965499754507,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9,
+    "kendall": 0.7777777777777778,
+    "pairwise_agreement": 0.8888888888888888,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.7833333333333333,
+    "kendall": 0.6666666666666666,
+    "pairwise_agreement": 0.8333333333333334,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8214285714285715,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8928571428571429,
+    "kendall": 0.8095238095238096,
+    "pairwise_agreement": 0.9047619047619048,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 0.5018826350569725,
+   "simulation_time_s": 8.491344762034714
+  },
+  {
+   "circuit": "ghz_chain_8q",
+   "family": "ghz_chain",
+   "n_qubits": 8,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9999965499754507,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9666666666666667,
+    "kendall": 0.8888888888888888,
+    "pairwise_agreement": 0.9444444444444444,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8833333333333333,
+    "kendall": 0.7777777777777778,
+    "pairwise_agreement": 0.8888888888888888,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9285714285714288,
+    "kendall": 0.8095238095238096,
+    "pairwise_agreement": 0.9047619047619048,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 1.3421551887877285,
+   "simulation_time_s": 10.966952757444233
+  },
+  {
+   "circuit": "ghz_star_10q",
+   "family": "ghz_star",
+   "n_qubits": 10,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9999965499754507,
+   "all": {
+    "n": 9,
+    "esp_top": "ionq_aria_1",
+    "hf_top": "fake_boston",
+    "top1": false,
+    "spearman": 0.8666666666666667,
+    "kendall": 0.7222222222222222,
+    "pairwise_agreement": 0.8611111111111112,
+    "hf_gap_of_esp_choice": 0.0026497715798813326,
+    "hf_gap_in_shot_std": 0.6213272326255965
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "ionq_aria_1",
+    "hf_top": "ionq_aria_1",
+    "top1": true,
+    "spearman": 0.8833333333333333,
+    "kendall": 0.7777777777777778,
+    "pairwise_agreement": 0.8888888888888888,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.7500000000000002,
+    "kendall": 0.6190476190476191,
+    "pairwise_agreement": 0.8095238095238095,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.7500000000000002,
+    "kendall": 0.6190476190476191,
+    "pairwise_agreement": 0.8095238095238095,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "trapped_ion",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 7.107954827602953,
+   "simulation_time_s": 50.443025179207325
+  },
+  {
+   "circuit": "ghz_star_4q",
+   "family": "ghz_star",
+   "n_qubits": 4,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9999965499754507,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9833333333333333,
+    "kendall": 0.9444444444444445,
+    "pairwise_agreement": 0.9722222222222222,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8333333333333333,
+    "kendall": 0.6666666666666666,
+    "pairwise_agreement": 0.8333333333333334,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9285714285714288,
+    "kendall": 0.8095238095238096,
+    "pairwise_agreement": 0.9047619047619048,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 0.46892240503802896,
+   "simulation_time_s": 7.042296861298382
+  },
+  {
+   "circuit": "ghz_star_7q",
+   "family": "ghz_star",
+   "n_qubits": 7,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9999965499754507,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9333333333333332,
+    "kendall": 0.8333333333333334,
+    "pairwise_agreement": 0.9166666666666666,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9333333333333332,
+    "kendall": 0.8333333333333334,
+    "pairwise_agreement": 0.9166666666666666,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8571428571428573,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8571428571428573,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 3.083785029128194,
+   "simulation_time_s": 10.641510972287506
+  },
+  {
+   "circuit": "qaoa_3reg_10q_p1",
+   "family": "qaoa_3reg",
+   "n_qubits": 10,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9668436224943221,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "ionq_aria_1",
+    "ionq_forte_1"
+   ],
+   "hf_top_stable_across_seeds": false,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 52.15633636293933,
+   "simulation_time_s": 107.85873317578807
+  },
+  {
+   "circuit": "qaoa_3reg_6q_p1",
+   "family": "qaoa_3reg",
+   "n_qubits": 6,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.998440743772988,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9666666666666667,
+    "kendall": 0.8888888888888888,
+    "pairwise_agreement": 0.9444444444444444,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9333333333333332,
+    "kendall": 0.8333333333333334,
+    "pairwise_agreement": 0.9166666666666666,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8928571428571429,
+    "kendall": 0.8095238095238096,
+    "pairwise_agreement": 0.9047619047619048,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 1.3271965142339468,
+   "simulation_time_s": 8.757687437813729
+  },
+  {
+   "circuit": "qaoa_3reg_8q_p1",
+   "family": "qaoa_3reg",
+   "n_qubits": 8,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9937534123760305,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9833333333333333,
+    "kendall": 0.9444444444444445,
+    "pairwise_agreement": 0.9722222222222222,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9,
+    "kendall": 0.7777777777777778,
+    "pairwise_agreement": 0.8888888888888888,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8571428571428573,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 5.6340554198250175,
+   "simulation_time_s": 12.926252653822303
+  },
+  {
+   "circuit": "qaoa_ring_4q_p1",
+   "family": "qaoa_ring",
+   "n_qubits": 4,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9997091069831381,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9666666666666667,
+    "kendall": 0.8888888888888888,
+    "pairwise_agreement": 0.9444444444444444,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 0.8254022230394185,
+   "simulation_time_s": 7.460403309203684
+  },
+  {
+   "circuit": "qaoa_ring_8q_p2",
+   "family": "qaoa_ring",
+   "n_qubits": 8,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9941552131888273,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_torino",
+    "top1": false,
+    "spearman": 0.7999999999999999,
+    "kendall": 0.611111111111111,
+    "pairwise_agreement": 0.8055555555555556,
+    "hf_gap_of_esp_choice": 4.250427501506504e-05,
+    "hf_gap_in_shot_std": 0.2064600980519542
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "ionq_forte_1",
+    "top1": false,
+    "spearman": 0.8666666666666667,
+    "kendall": 0.7222222222222222,
+    "pairwise_agreement": 0.8611111111111112,
+    "hf_gap_of_esp_choice": 9.136429249245737e-05,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_torino",
+    "top1": false,
+    "spearman": 0.7857142857142859,
+    "kendall": 0.6190476190476191,
+    "pairwise_agreement": 0.8095238095238095,
+    "hf_gap_of_esp_choice": 4.250427501506504e-05,
+    "hf_gap_in_shot_std": 0.2064600980519542
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8214285714285715,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_torino",
+    "fake_boston",
+    "fake_torino"
+   ],
+   "hf_top_stable_across_seeds": false,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 2.1742111407220364,
+   "simulation_time_s": 57.78627241309732
+  },
+  {
+   "circuit": "qft_3q",
+   "family": "qft",
+   "n_qubits": 3,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 1.0,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9833333333333333,
+    "kendall": 0.9444444444444445,
+    "pairwise_agreement": 0.9722222222222222,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8333333333333333,
+    "kendall": 0.6666666666666666,
+    "pairwise_agreement": 0.8333333333333334,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8571428571428573,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 0.6714838948100805,
+   "simulation_time_s": 6.251475233584642
+  },
+  {
+   "circuit": "qft_5q",
+   "family": "qft",
+   "n_qubits": 5,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 1.0,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9166666666666666,
+    "kendall": 0.8333333333333334,
+    "pairwise_agreement": 0.9166666666666666,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8166666666666667,
+    "kendall": 0.6666666666666666,
+    "pairwise_agreement": 0.8333333333333334,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8214285714285715,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8571428571428573,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 1.2515317630022764,
+   "simulation_time_s": 8.146553939208388
+  },
+  {
+   "circuit": "qft_8q",
+   "family": "qft",
+   "n_qubits": 8,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 1.0,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9666666666666667,
+    "kendall": 0.8888888888888888,
+    "pairwise_agreement": 0.9444444444444444,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9333333333333332,
+    "kendall": 0.8333333333333334,
+    "pairwise_agreement": 0.9166666666666666,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 8.86541897105053,
+   "simulation_time_s": 13.561760301236063
+  },
+  {
+   "circuit": "random_10q_d4",
+   "family": "random",
+   "n_qubits": 10,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9785575801160783,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9833333333333333,
+    "kendall": 0.9444444444444445,
+    "pairwise_agreement": 0.9722222222222222,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9833333333333333,
+    "kendall": 0.9444444444444445,
+    "pairwise_agreement": 0.9722222222222222,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 77.34217466600239,
+   "simulation_time_s": 40.31678614066914
+  },
+  {
+   "circuit": "random_3q_d6",
+   "family": "random",
+   "n_qubits": 3,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9999110307717943,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9500000000000001,
+    "kendall": 0.8888888888888888,
+    "pairwise_agreement": 0.9444444444444444,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8833333333333333,
+    "kendall": 0.7777777777777778,
+    "pairwise_agreement": 0.8888888888888888,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8928571428571429,
+    "kendall": 0.8095238095238096,
+    "pairwise_agreement": 0.9047619047619048,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8928571428571429,
+    "kendall": 0.8095238095238096,
+    "pairwise_agreement": 0.9047619047619048,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 0.6033924920484424,
+   "simulation_time_s": 6.4293128927238286
+  },
+  {
+   "circuit": "random_6q_d8",
+   "family": "random",
+   "n_qubits": 6,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9982504412788696,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9833333333333333,
+    "kendall": 0.9444444444444445,
+    "pairwise_agreement": 0.9722222222222222,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9642857142857145,
+    "kendall": 0.9047619047619049,
+    "pairwise_agreement": 0.9523809523809523,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 1.4725208776071668,
+   "simulation_time_s": 9.15780401462689
+  },
+  {
+   "circuit": "random_8q_d5",
+   "family": "random",
+   "n_qubits": 8,
+   "n_simulated": 9,
+   "ideal_sampled_HF": 0.9922966492406644,
+   "all": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "all_exact": {
+    "n": 9,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.9166666666666666,
+    "kendall": 0.8333333333333334,
+    "pairwise_agreement": 0.9166666666666666,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "ibm": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 1.0,
+    "kendall": 1.0,
+    "pairwise_agreement": 1.0,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": 0.0
+   },
+   "ibm_exact": {
+    "n": 7,
+    "esp_top": "fake_boston",
+    "hf_top": "fake_boston",
+    "top1": true,
+    "spearman": 0.8214285714285715,
+    "kendall": 0.7142857142857143,
+    "pairwise_agreement": 0.8571428571428571,
+    "hf_gap_of_esp_choice": 0.0,
+    "hf_gap_in_shot_std": null
+   },
+   "hf_top_per_seed": [
+    "fake_boston",
+    "fake_boston",
+    "fake_boston"
+   ],
+   "hf_top_stable_across_seeds": true,
+   "esp_top_technology": "superconducting",
+   "hf_top_technology": "superconducting",
+   "calibration_zero": [],
+   "selection_time_s": 4.715026192832738,
+   "simulation_time_s": 11.156374004203826
+  }
+ ],
+ "overall": {
+  "n_circuits": 18,
+  "n_rows": 162,
+  "all": {
+   "top1_agreement": 0.8888888888888888,
+   "n_circuits": 18,
+   "spearman": {
+    "mean": 0.950925925925926,
+    "median": 0.9666666666666667,
+    "min": 0.7999999999999999,
+    "max": 1.0
+   },
+   "kendall": {
+    "mean": 0.8827160493827161,
+    "median": 0.8888888888888888,
+    "min": 0.611111111111111,
+    "max": 1.0
+   },
+   "pairwise_agreement": {
+    "mean": 0.941358024691358,
+    "median": 0.9444444444444444,
+    "min": 0.8055555555555556,
+    "max": 1.0
+   },
+   "hf_gap_of_esp_choice": {
+    "mean": 0.00014957088082757764,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0026497715798813326
+   }
+  },
+  "all_exact": {
+   "top1_agreement": 0.9444444444444444,
+   "n_circuits": 18,
+   "spearman": {
+    "mean": 0.8759259259259259,
+    "median": 0.8916666666666666,
+    "min": 0.41666666666666663,
+    "max": 1.0
+   },
+   "kendall": {
+    "mean": 0.7777777777777778,
+    "median": 0.7777777777777778,
+    "min": 0.3333333333333333,
+    "max": 1.0
+   },
+   "pairwise_agreement": {
+    "mean": 0.8888888888888888,
+    "median": 0.8888888888888888,
+    "min": 0.6666666666666666,
+    "max": 1.0
+   },
+   "hf_gap_of_esp_choice": {
+    "mean": 5.075794027358742e-06,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 9.136429249245737e-05
+   }
+  },
+  "ibm": {
+   "top1_agreement": 0.9444444444444444,
+   "n_circuits": 18,
+   "spearman": {
+    "mean": 0.9226190476190479,
+    "median": 0.9642857142857145,
+    "min": 0.7500000000000002,
+    "max": 1.0
+   },
+   "kendall": {
+    "mean": 0.8518518518518519,
+    "median": 0.9047619047619049,
+    "min": 0.6190476190476191,
+    "max": 1.0
+   },
+   "pairwise_agreement": {
+    "mean": 0.925925925925926,
+    "median": 0.9523809523809523,
+    "min": 0.8095238095238095,
+    "max": 1.0
+   },
+   "hf_gap_of_esp_choice": {
+    "mean": 2.3613486119480577e-06,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 4.250427501506504e-05
+   }
+  },
+  "ibm_exact": {
+   "top1_agreement": 1.0,
+   "n_circuits": 18,
+   "spearman": {
+    "mean": 0.880952380952381,
+    "median": 0.8928571428571429,
+    "min": 0.5357142857142858,
+    "max": 1.0
+   },
+   "kendall": {
+    "mean": 0.7936507936507937,
+    "median": 0.8095238095238096,
+    "min": 0.4285714285714286,
+    "max": 1.0
+   },
+   "pairwise_agreement": {
+    "mean": 0.8968253968253967,
+    "median": 0.9047619047619048,
+    "min": 0.7142857142857143,
+    "max": 1.0
+   },
+   "hf_gap_of_esp_choice": {
+    "mean": 0.0,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "top1_within_2_shot_std": 1.0,
+  "hf_top_stable_across_seeds": 0.8888888888888888,
+  "esp_top_technology_counts": {
+   "superconducting": 17,
+   "trapped_ion": 1
+  },
+  "hf_top_technology_counts": {
+   "superconducting": 18
+  },
+  "same_top_technology": 0.9444444444444444,
+  "pooled_log10ESP_vs_log10HF_exact": {
+   "pearson": 0.4014359479697348,
+   "spearman": 0.471861985065506,
+   "n": 162
+  },
+  "ESP_minus_HF_exact": {
+   "mean": -0.2507571127384883,
+   "min": -0.9728279659674711,
+   "max": -0.003885242196660643
+  },
+  "by_family": {
+   "ghz_chain": {
+    "n": 3,
+    "top1": 1.0,
+    "kendall_mean": 0.8333333333333334,
+    "ibm_top1": 1.0,
+    "ibm_kendall_mean": 0.8412698412698413
+   },
+   "ghz_star": {
+    "n": 3,
+    "top1": 0.6666666666666666,
+    "kendall_mean": 0.8333333333333334,
+    "ibm_top1": 1.0,
+    "ibm_kendall_mean": 0.746031746031746
+   },
+   "qaoa_3reg": {
+    "n": 3,
+    "top1": 1.0,
+    "kendall_mean": 0.9444444444444445,
+    "ibm_top1": 1.0,
+    "ibm_kendall_mean": 0.9365079365079366
+   },
+   "qaoa_ring": {
+    "n": 2,
+    "top1": 0.5,
+    "kendall_mean": 0.8055555555555556,
+    "ibm_top1": 0.5,
+    "ibm_kendall_mean": 0.8095238095238095
+   },
+   "qft": {
+    "n": 3,
+    "top1": 1.0,
+    "kendall_mean": 0.888888888888889,
+    "ibm_top1": 1.0,
+    "ibm_kendall_mean": 0.8412698412698414
+   },
+   "random": {
+    "n": 4,
+    "top1": 1.0,
+    "kendall_mean": 0.9444444444444444,
+    "ibm_top1": 1.0,
+    "ibm_kendall_mean": 0.9047619047619049
+   }
+  },
+  "per_device": {
+   "fake_boston": {
+    "n": 18,
+    "esp_rank_mean": 1.0555555555555556,
+    "hf_rank_mean": 1.0555555555555556,
+    "ESP_mean": 0.9027006047164797,
+    "HF_exact_mean": 0.9807891585292978,
+    "technology": "superconducting"
+   },
+   "fake_brisbane": {
+    "n": 18,
+    "esp_rank_mean": 7.777777777777778,
+    "hf_rank_mean": 7.888888888888889,
+    "ESP_mean": 0.495907199090967,
+    "HF_exact_mean": 0.8664262580808111,
+    "technology": "superconducting"
+   },
+   "fake_fez": {
+    "n": 18,
+    "esp_rank_mean": 3.2777777777777777,
+    "hf_rank_mean": 3.1666666666666665,
+    "ESP_mean": 0.7576180655998622,
+    "HF_exact_mean": 0.9480286291075761,
+    "technology": "superconducting"
+   },
+   "fake_hanoi": {
+    "n": 18,
+    "esp_rank_mean": 6.666666666666667,
+    "hf_rank_mean": 5.888888888888889,
+    "ESP_mean": 0.5539145934023283,
+    "HF_exact_mean": 0.9170811551131551,
+    "technology": "superconducting"
+   },
+   "fake_sherbrooke": {
+    "n": 18,
+    "esp_rank_mean": 7.111111111111111,
+    "hf_rank_mean": 7.277777777777778,
+    "ESP_mean": 0.4990098833738834,
+    "HF_exact_mean": 0.8816383374105898,
+    "technology": "superconducting"
+   },
+   "fake_strasbourg": {
+    "n": 18,
+    "esp_rank_mean": 8.277777777777779,
+    "hf_rank_mean": 8.38888888888889,
+    "ESP_mean": 0.4647509674097874,
+    "HF_exact_mean": 0.881335809105984,
+    "technology": "superconducting"
+   },
+   "fake_torino": {
+    "n": 18,
+    "esp_rank_mean": 5.0,
+    "hf_rank_mean": 5.222222222222222,
+    "ESP_mean": 0.7191151637058538,
+    "HF_exact_mean": 0.9440740869073215,
+    "technology": "superconducting"
+   },
+   "ionq_aria_1": {
+    "n": 18,
+    "esp_rank_mean": 3.2222222222222223,
+    "hf_rank_mean": 3.2222222222222223,
+    "ESP_mean": 0.8302290284430398,
+    "HF_exact_mean": 0.9482147158206506,
+    "technology": "trapped_ion"
+   },
+   "ionq_forte_1": {
+    "n": 18,
+    "esp_rank_mean": 2.611111111111111,
+    "hf_rank_mean": 2.888888888888889,
+    "ESP_mean": 0.8485335102097504,
+    "HF_exact_mean": 0.9610048805229607,
+    "technology": "trapped_ion"
+   }
+  },
+  "time": {
+   "selection_s": 170.94091279059649,
+   "simulation_s": 407.51740631181747,
+   "sim_per_row_mean_s": 2.5155395451346756,
+   "sim_per_row_max_s": 30.28251165477559
+  }
+ },
+ "checks": {
+  "max_duration_rel_diff": 2.7586971274662034e-15,
+  "max_idle_over_tau_abs_diff": 7.549516567451064e-15,
+  "max_noise_free_abs_diff": 9.855363841566223e-09,
+  "n_t2_capped_rows": 18,
+  "all_equivalence_ok": true,
+  "n_randomized_equivalence_rows": 18,
+  "shots_HF_below_exact_rows": 162
+ }
+}

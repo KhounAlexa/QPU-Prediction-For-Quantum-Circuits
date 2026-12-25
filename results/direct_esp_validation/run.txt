@@ -1,0 +1,19 @@
+ghz_chain_2q        2q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 1.4s  sim 30.1s
+ghz_chain_5q        5q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 0.5s  sim 8.5s
+ghz_chain_8q        8q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 1.3s  sim 11.0s
+ghz_star_10q       10q  ESP top: ionq_aria_1    HF top: fake_boston    devices 9  select 7.1s  sim 50.4s
+ghz_star_4q         4q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 0.5s  sim 7.0s
+ghz_star_7q         7q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 3.1s  sim 10.6s
+qaoa_3reg_10q_p1   10q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 52.2s  sim 107.9s
+qaoa_3reg_6q_p1     6q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 1.3s  sim 8.8s
+qaoa_3reg_8q_p1     8q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 5.6s  sim 12.9s
+qaoa_ring_4q_p1     4q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 0.8s  sim 7.5s
+qaoa_ring_8q_p2     8q  ESP top: fake_boston    HF top: fake_torino    devices 9  select 2.2s  sim 57.8s
+qft_3q              3q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 0.7s  sim 6.3s
+qft_5q              5q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 1.3s  sim 8.1s
+qft_8q              8q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 8.9s  sim 13.6s
+random_10q_d4      10q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 77.3s  sim 40.3s
+random_3q_d6        3q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 0.6s  sim 6.4s
+random_6q_d8        6q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 1.5s  sim 9.2s
+random_8q_d5        8q  ESP top: fake_boston    HF top: fake_boston    devices 9  select 4.7s  sim 11.2s
+total 583.2 s; rows 162; rejected 0; excluded 0

@@ -21,8 +21,11 @@ COLUMNS = ["rank", "qpu", "technology", "compile_config", "compiled_depth", "gat
 def select_qpu(circuit_path: str, profiles: list[Profile] | None = None, levels=DEFAULT_LEVELS, seed: int = 42,
                filter_faulty: bool = False, ionq_rewrite: bool = True, check_equiv: bool = True,
                max_equiv_qubits: int = 10, out_dir: str | None = None, tag: str | None = None,
-               verbose: bool = True, ionq_levels=DEFAULT_IONQ_LEVELS) -> dict:
+               verbose: bool = True, ionq_levels=DEFAULT_IONQ_LEVELS, keep_circuits: bool = False) -> dict:
+    """Rank the profiles for one circuit file. keep_circuits adds result['compiled_circuits'],
+    a {(qpu, compile_config): QuantumCircuit} dict kept in memory only (never written to disk)."""
     t_start = time.perf_counter()
+    compiled_circuits = {}
     profiles = profiles if profiles is not None else load_all_profiles()
     qc = load_circuit(circuit_path)
     feats = circuit_features(qc)
@@ -37,6 +40,8 @@ def select_qpu(circuit_path: str, profiles: list[Profile] | None = None, levels=
         target = build_target(prof, filter_faulty=filter_faulty)
         rows = []
         for c in compile_all(qc, prof, target, levels, seed, ionq_rewrite, check_equiv, max_equiv_qubits, ionq_levels):
+            if keep_circuits:
+                compiled_circuits[(prof.name, c.config)] = c.circuit
             row = {"qpu": prof.name, "technology": prof.technology, "compile_config": c.config,
                    "compile_time_s": c.compile_time_s, "equivalence": c.equivalence,
                    "calibration_source": prof.calibration_source, "values_are": prof.values_are}
@@ -83,6 +88,8 @@ def select_qpu(circuit_path: str, profiles: list[Profile] | None = None, levels=
         "selection_time_s": time.perf_counter() - t_start, "run_at": dt.datetime.now().isoformat(timespec="seconds"),
         "note": "All durations and probabilities are estimates from calibration snapshots; nothing was executed.",
     }
+    if keep_circuits:
+        result["compiled_circuits"] = compiled_circuits
     if out_dir:
         write_results(result, out_dir, tag)
     if verbose:
@@ -163,7 +170,7 @@ def write_results(res: dict, out_dir: str, tag: str | None = None) -> tuple[str,
         for r in res["unscorable"]:
             w.writerow({"qpu": r["qpu"], "technology": r["technology"], "status": "unscorable: " + r["reason"]})
     with open(json_path, "w") as f:
-        json.dump(res, f, indent=1, default=_json_default)
+        json.dump({k: v for k, v in res.items() if k != "compiled_circuits"}, f, indent=1, default=_json_default)
     return csv_path, json_path
 
 

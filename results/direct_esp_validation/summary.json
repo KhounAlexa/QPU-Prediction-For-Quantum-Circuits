@@ -1,0 +1,125 @@
+{
+ "run_at": "2026-12-25T06:10:56",
+ "shots": 10000,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "simulator": "qiskit-aer AerSimulator(method='density_matrix')",
+ "profiles": [
+  "fake_boston",
+  "fake_brisbane",
+  "fake_fez",
+  "fake_hanoi",
+  "fake_sherbrooke",
+  "fake_strasbourg",
+  "fake_torino",
+  "ionq_aria_1",
+  "ionq_forte_1"
+ ],
+ "snapshot_hashes": {
+  "fake_boston": "8f26c0c1fc623d4f19f5005c15fffee3f610f8391062f2fdad1b98ab6c5b4925",
+  "fake_brisbane": "536a6d31e2b1efa4665c8d4b70d085a60a2a4d64a39a07f33c43c4e9132bafdd",
+  "fake_fez": "e226ccf4f09a9f945a6ae50bddd118bcba2d6f381040cee5472bfa3492d0cadf",
+  "fake_hanoi": "6dd2d9518038ff74e35b89ebd8ebb28b532d735a53ad9ffbf7fbc1b33ccffab9",
+  "fake_sherbrooke": "2df14eac1cbe6662e37242a5f1f68c24429e8e622255ccf88f5abf41e6d04489",
+  "fake_strasbourg": "c2c2d8c0ad70260b7e6105e844ff3039caeff50406ebe487cb5d7641a189ed1c",
+  "fake_torino": "5caf8c1b4c051102bb332ac185ac082d6dc801d940a5b3cb2c625ae802118e0f",
+  "ionq_aria_1": "a29531ec7f43472f39f2897875ee8076f47bb898dae33f400f01039ebb0d681a",
+  "ionq_forte_1": "61635f3431360bc7da2a0c194d0aaf3a3a932e36e3ea4c3d927d4479332dc2c2"
+ },
+ "circuits": [
+  "ghz_chain_2q",
+  "ghz_chain_5q",
+  "ghz_chain_8q",
+  "ghz_star_10q",
+  "ghz_star_4q",
+  "ghz_star_7q",
+  "qaoa_3reg_10q_p1",
+  "qaoa_3reg_6q_p1",
+  "qaoa_3reg_8q_p1",
+  "qaoa_ring_4q_p1",
+  "qaoa_ring_8q_p2",
+  "qft_3q",
+  "qft_5q",
+  "qft_8q",
+  "random_10q_d4",
+  "random_3q_d6",
+  "random_6q_d8",
+  "random_8q_d5"
+ ],
+ "n_rows": 162,
+ "rejected_equivalence": [],
+ "excluded": [],
+ "ionq_noise_conversion": {
+  "ionq_forte_1": {
+   "gpi": {
+    "profile_error": 0.0002,
+    "duration_s": 0.00013,
+    "relaxation_infidelity": 4.549716937207737e-05,
+    "model_average_gate_infidelity": 0.00020000000000031104
+   },
+   "gpi2": {
+    "profile_error": 0.0002,
+    "duration_s": 0.00013,
+    "relaxation_infidelity": 4.549716937207737e-05,
+    "model_average_gate_infidelity": 0.00020000000000031104
+   },
+   "zz": {
+    "profile_error": 0.004,
+    "duration_s": 0.00095,
+    "relaxation_infidelity": 0.0007974384889475328,
+    "model_average_gate_infidelity": 0.0039999999999998925
+   },
+   "readout": {
+    "spam_error": 0.005,
+    "model": "symmetric assignment error p(flip) = SPAM on every measured qubit"
+   },
+   "T1_s": 10.0,
+   "T2_s": 1.0,
+   "source": "Aer basic_device_gate_errors on the profile figures (uniform device)"
+  },
+  "ionq_aria_1": {
+   "gpi": {
+    "profile_error": 0.0006,
+    "duration_s": 0.000135,
+    "relaxation_infidelity": 4.724694744917546e-05,
+    "model_average_gate_infidelity": 0.000600000000000267
+   },
+   "gpi2": {
+    "profile_error": 0.0006,
+    "duration_s": 0.000135,
+    "relaxation_infidelity": 4.724694744917546e-05,
+    "model_average_gate_infidelity": 0.000600000000000267
+   },
+   "ms": {
+    "profile_error": 0.006,
+    "duration_s": 0.0006,
+    "relaxation_infidelity": 0.0005037759743812265,
+    "model_average_gate_infidelity": 0.005999999999999561
+   },
+   "readout": {
+    "spam_error": 0.0039,
+    "model": "symmetric assignment error p(flip) = SPAM on every measured qubit"
+   },
+   "T1_s": 10.0,
+   "T2_s": 1.0,
+   "source": "Aer basic_device_gate_errors on the profile figures (uniform device)"
+  }
+ },
+ "assumptions": [
+  "Gate noise (both technologies) is Aer's device model: thermal relaxation for the gate duration with the qubit's T1/T2, followed by a depolarizing channel whose strength is chosen so that the average gate infidelity of the composition equals the calibrated gate error. Relaxation during a gate is therefore part of the calibrated error, not added on top of it (no double counting).",
+  "Idle noise is thermal relaxation on the delays of an ASAP schedule built from the same durations the ESP formula uses; the padded idle time per qubit is checked against the ESP decay term for every circuit. ESP models idle decay as exp(-idle/min(T1,T2)); the simulation applies the T1/T2 channel. These differ by construction and the comparison is on rankings.",
+  "No relaxation is applied during measurement on either technology (Aer's from_backend model attaches no relaxation to measure; IonQ's readout duration is unpublished). The ESP timeline includes the IBM readout durations, which are uniform per device, so they add no idle time on either side.",
+  "IBM readout noise is the fake backend's asymmetric assignment matrix (prob_meas1_prep0, prob_meas0_prep1); ESP uses the symmetric readout_error of the same snapshot. IonQ readout noise is the published SPAM error as a symmetric assignment error on every measured qubit; no separate state-preparation error is applied, so the SPAM figure is counted once (as in the ESP profile assumption).",
+  "IonQ values are device-wide averages applied uniformly (profile values_are = 'average'); the two-qubit error is applied to every MS/ZZ use regardless of angle; GPi and GPi2 share the 1q error and duration.",
+  "T2 is capped at 2*T1 where a snapshot violates the physical bound (Aer's device model does the same for gate relaxation); the number of capped qubits is recorded per simulation.",
+  "The selector's compiled circuits are simulated exactly as compiled (no re-transpilation); IonQ native gates become labelled unitaries of their own matrix so the noise stays attached to the native operation.",
+  "Aria-1 is retired; its simulation is a historical profile only."
+ ],
+ "total_time_s": 583.2455912381411,
+ "selection_time_s": 170.94091279059649,
+ "simulation_time_s": 407.51740631181747,
+ "note": "Simulations of noise models built from the same calibration snapshots the ESP uses; not hardware."
+}

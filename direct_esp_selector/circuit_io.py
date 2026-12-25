@@ -110,6 +110,18 @@ def check_equivalence(qc_in: QuantumCircuit, qc_out: QuantumCircuit, max_qubits:
     compiler's qubit layout and final permutation. The compiled circuit is squeezed onto the
     physical qubits it touches, so a 127-qubit device circuit is checked on a few qubits.
     Returns 'ok', 'MISMATCH' or 'skipped: <reason>'."""
+    pair = aligned_pair(qc_in, qc_out, max_qubits)
+    if isinstance(pair, str):
+        return pair
+    ref, squeezed = pair
+    return "ok" if Operator(ref).equiv(Operator(squeezed)) else "MISMATCH"
+
+
+def aligned_pair(qc_in: QuantumCircuit, qc_out: QuantumCircuit, max_qubits: int = 10):
+    """(reference, squeezed) circuits on the same small qubit set whose unitaries must agree up to
+    global phase: the input composed on the initial layout plus swaps undoing the final
+    permutation, and the compiled circuit squeezed onto the qubits it touches. Returns a
+    'skipped: <reason>' string when the pair cannot be built within max_qubits."""
     a = qc_in.remove_final_measurements(inplace=False)
     b = qc_out.remove_final_measurements(inplace=False)
     for c in (a, b):
@@ -149,4 +161,4 @@ def check_equivalence(qc_in: QuantumCircuit, qc_out: QuantumCircuit, max_qubits:
             j = perm[i]
             ref.swap(i, j)
             perm[i], perm[j] = perm[j], j
-    return "ok" if Operator(ref).equiv(Operator(squeezed)) else "MISMATCH"
+    return ref, squeezed

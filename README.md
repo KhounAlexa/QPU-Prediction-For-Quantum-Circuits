@@ -82,3 +82,18 @@ hold the published device-wide averages of IonQ Aria-1 and Forte-1 with a source
 the list of unpublished fields and the assumptions used (`values_are: average`). Every profile
 carries a snapshot hash that is checked on load; the compile Target is built from the loaded
 profile, so compilation and scoring always see the same snapshot.
+
+### Validation against Aer noise simulations (`validation/`)
+
+A small experiment that compares the selector's ESP ranking with the Hellinger fidelity of Qiskit
+Aer noise simulations of the selected compilation on every profile (18 GHZ, QFT, QAOA and random
+circuits of 2 to 10 qubits; 10,000 shots; seeds 1, 2, 3; exact ideal distributions). IBM profiles
+use `NoiseModel.from_backend` of the same fake-backend snapshot; IonQ profiles use Aer's device
+model applied to the profile figures. The noise models are built from the same calibration data
+the ESP uses, so this is a consistency check, not hardware validation. Report:
+`validation_report.md`; results: `results/direct_esp_validation/`.
+
+    .venv/bin/python -m validation.make_circuits                      # circuits -> validation/circuits/
+    .venv/bin/python -m validation.run_validation                     # ~10 min; rows.csv, per_circuit.csv, summary.json
+    .venv/bin/python -m validation.analyze                            # metrics.json, tables.md
+    .venv/bin/python -m pytest tests/test_validation.py -q
